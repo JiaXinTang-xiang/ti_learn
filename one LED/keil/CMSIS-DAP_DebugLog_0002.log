@@ -1,0 +1,48 @@
+CMSIS_AGDI.DLL - CMSIS-DAP Driver Log
+
+00:53:55:073 (21/05/2025) - START SEQUENCE "InitTarget", "default" - ID 0
+00:53:55:073 (21/05/2025) - START SEQUENCE "InitInternals", "default" - ID 1
+00:53:55:073 (21/05/2025) - START SEQUENCE "InitDriver", "default" - ID 2
+00:53:55:073 (21/05/2025) - END SEQUENCE "InitDriver", "success" - ID 3
+00:53:55:073 (21/05/2025) - START SEQUENCE "InitDebugger", "default" - ID 4
+00:53:55:511 (21/05/2025) - END SEQUENCE "InitDebugger", "success" - ID 5
+00:53:55:511 (21/05/2025) - END SEQUENCE "InitInternals", "success" - ID 6
+00:53:55:511 (21/05/2025) - START SEQUENCE "DebugPortSetup", "calling sequence" - ID 7
+00:53:55:525 (21/05/2025) - READ  DP  Access, Addr 0x00000000, Val 0x6BA02477, "DAP Read DP - Success" - ID 0
+00:53:55:525 (21/05/2025) - END SEQUENCE "DebugPortSetup", "success" - ID 8
+00:53:55:525 (21/05/2025) - START SEQUENCE "DebugGetDeviceList", "default" - ID 9
+00:53:55:529 (21/05/2025) - END SEQUENCE "DebugGetDeviceList", "success" - ID 10
+00:53:55:529 (21/05/2025) - START SEQUENCE "PDSCDebug_DebugGetDeviceNames", "default" - ID 11
+00:53:55:529 (21/05/2025) - END SEQUENCE "PDSCDebug_DebugGetDeviceNames", "success" - ID 12
+  00:53:55:529 (21/05/2025) - START SEQUENCE "DebugPortStart", "calling sequence" - ID 13
+  00:53:55:596 (21/05/2025) - END SEQUENCE "DebugPortStart", "success" - ID 14
+00:53:55:596 (21/05/2025) - START SEQUENCE "DebugReadDAPFeatures", "default" - ID 15
+00:53:55:596 (21/05/2025) - START SEQUENCE "_EvalDPID", "default" - ID 16
+00:53:55:596 (21/05/2025) - END SEQUENCE "_EvalDPID", "success" - ID 17
+00:53:55:597 (21/05/2025) - WRITE DP  Access, Addr 0x00000008, Val 0x00000000, "DAP Write DP - Success" - ID 1
+00:53:55:601 (21/05/2025) - READ  AP  Access, AP 0x00000000, Addr 0x000000FC, Val 0x00000000, "DAP Read AP - Success" - ID 2
+00:53:55:601 (21/05/2025) - READ  AP  Access, AP 0x00000000, Addr 0x000000FC, Val 0x00000000, "SWD Read AP - Success" - ID 3
+00:53:55:601 (21/05/2025) - Warning: Unknown AP (Idx - 0, ID - 0x00000000)
+00:53:55:613 (21/05/2025) - WRITE AP  Access, AP 0x00000000, Addr 0x00000000, Val 0x23000052, "DAP Write AP - Success" - ID 4
+00:53:55:613 (21/05/2025) - END SEQUENCE "DebugReadDAPFeatures", "success" - ID 18
+00:53:55:613 (21/05/2025) - START SEQUENCE "DebugDeviceUnlock", "calling sequence" - ID 19
+  00:53:55:617 (21/05/2025) - READ  AP  Access, AP 0x00000000, Addr 0x000000FC, Val 0x00000000, "SWD Read AP - Success" - ID 5
+  Warning: Unknown AP (Idx - 0, ID - 0x00000000)
+00:53:55:635 (21/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0x41C40004, End Addr 0x41C40007, "DAP Read Memory Block (32-bit accesses) - Success" - ID 6
+  Item #0, AP 0, Addr 0x41C40004, Value 0x00000000
+00:53:59:460 (21/05/2025) - END SEQUENCE "InitTarget", "failed" - ID 20
+00:53:59:460 (21/05/2025) - START SEQUENCE "StopTarget", "default" - ID 21
+  00:53:59:463 (21/05/2025) - READ  AP  Access, AP 0x00000000, Addr 0x000000FC, Val 0x84770001, "SWD Read AP - Success" - ID 7
+00:53:59:484 (21/05/2025) - WRITE MEM BLOCK Access, AP 0x00000000, Start Addr 0x00000000, End Addr 0x00000007, "DAP Write Memory Block - Success" - ID 8
+  Item #0, AP 0, Addr 0x00000000, Value 0x00000002
+  Item #1, AP 0, Addr 0x00000004, Value 0x00000000
+00:53:59:484 (21/05/2025) - START SEQUENCE "_UnInitTrace", "default" - ID 22
+00:53:59:484 (21/05/2025) - END SEQUENCE "_UnInitTrace", "success" - ID 23
+00:53:59:484 (21/05/2025) - START SEQUENCE "DebugPortStop", "default" - ID 24
+00:53:59:486 (21/05/2025) - WRITE DP  Access, Addr 0x00000004, Val 0x00000000, "DAP Write DP - Success" - ID 9
+00:53:59:486 (21/05/2025) - END SEQUENCE "DebugPortStop", "success" - ID 25
+00:53:59:486 (21/05/2025) - START SEQUENCE "UnInitDebugger", "default" - ID 26
+00:53:59:491 (21/05/2025) - END SEQUENCE "UnInitDebugger", "success" - ID 27
+00:53:59:491 (21/05/2025) - START SEQUENCE "_UnInitDriver", "default" - ID 28
+00:53:59:491 (21/05/2025) - END SEQUENCE "_UnInitDriver", "success" - ID 29
+00:53:59:491 (21/05/2025) - END SEQUENCE "StopTarget", "success" - ID 30

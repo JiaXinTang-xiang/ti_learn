@@ -1,0 +1,546 @@
+CMSIS_AGDI.DLL - CMSIS-DAP Driver Log
+
+21:41:08:168 (19/05/2025) - START SEQUENCE "InitTarget", "default" - ID 0
+21:41:08:168 (19/05/2025) - START SEQUENCE "InitInternals", "default" - ID 1
+21:41:08:168 (19/05/2025) - START SEQUENCE "InitDriver", "default" - ID 2
+21:41:08:168 (19/05/2025) - END SEQUENCE "InitDriver", "success" - ID 3
+21:41:08:168 (19/05/2025) - START SEQUENCE "InitDebugger", "default" - ID 4
+21:41:08:602 (19/05/2025) - END SEQUENCE "InitDebugger", "success" - ID 5
+21:41:08:602 (19/05/2025) - END SEQUENCE "InitInternals", "success" - ID 6
+21:41:08:602 (19/05/2025) - START SEQUENCE "DebugPortSetup", "calling sequence" - ID 7
+21:41:08:616 (19/05/2025) - READ  DP  Access, Addr 0x00000000, Val 0x6BA02477, "DAP Read DP - Success" - ID 0
+21:41:08:616 (19/05/2025) - END SEQUENCE "DebugPortSetup", "success" - ID 8
+21:41:08:616 (19/05/2025) - START SEQUENCE "DebugGetDeviceList", "default" - ID 9
+21:41:08:621 (19/05/2025) - END SEQUENCE "DebugGetDeviceList", "success" - ID 10
+21:41:08:621 (19/05/2025) - START SEQUENCE "PDSCDebug_DebugGetDeviceNames", "default" - ID 11
+21:41:08:621 (19/05/2025) - END SEQUENCE "PDSCDebug_DebugGetDeviceNames", "success" - ID 12
+  21:41:08:621 (19/05/2025) - START SEQUENCE "DebugPortStart", "calling sequence" - ID 13
+  21:41:08:681 (19/05/2025) - END SEQUENCE "DebugPortStart", "success" - ID 14
+21:41:08:681 (19/05/2025) - START SEQUENCE "DebugReadDAPFeatures", "default" - ID 15
+21:41:08:681 (19/05/2025) - START SEQUENCE "_EvalDPID", "default" - ID 16
+21:41:08:681 (19/05/2025) - END SEQUENCE "_EvalDPID", "success" - ID 17
+21:41:08:682 (19/05/2025) - WRITE DP  Access, Addr 0x00000008, Val 0x00000000, "DAP Write DP - Success" - ID 1
+21:41:08:686 (19/05/2025) - READ  AP  Access, AP 0x00000000, Addr 0x000000FC, Val 0x84770001, "DAP Read AP - Success" - ID 2
+21:41:08:686 (19/05/2025) - READ  AP  Access, AP 0x00000000, Addr 0x000000FC, Val 0x84770001, "SWD Read AP - Success" - ID 3
+21:41:08:690 (19/05/2025) - READ  AP  Access, AP 0x00000000, Addr 0x00000000, Val 0x00800040, "DAP Read AP - Success" - ID 4
+21:41:08:701 (19/05/2025) - WRITE AP  Access, AP 0x00000000, Addr 0x00000000, Val 0x03000052, "DAP Write AP - Success" - ID 5
+21:41:08:701 (19/05/2025) - END SEQUENCE "DebugReadDAPFeatures", "success" - ID 18
+21:41:08:701 (19/05/2025) - START SEQUENCE "DebugDeviceUnlock", "calling sequence" - ID 19
+21:41:08:706 (19/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0x41C40004, End Addr 0x41C40007, "DAP Read Memory Block (32-bit accesses) - Success" - ID 6
+  Item #0, AP 0, Addr 0x41C40004, Value 0x2BB8802F
+21:41:08:706 (19/05/2025) - START SEQUENCE "DebugReadTargetFeatures", "default" - ID 20
+21:41:08:706 (19/05/2025) - START SEQUENCE "DebugReadRomTable", "default" - ID 21
+21:41:08:710 (19/05/2025) - READ  AP  Access, AP 0x00000000, Addr 0x000000F8, Val 0xF0000003, "DAP Read AP - Success" - ID 7
+21:41:08:721 (19/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0xF0000FF0, End Addr 0xF0000FFF, "DAP Read Memory Block - Success" - ID 8
+  Item #0, AP 0, Addr 0xF0000FF0, Value 0x0000000D
+  Item #1, AP 0, Addr 0xF0000FF4, Value 0x00000010
+  Item #2, AP 0, Addr 0xF0000FF8, Value 0x00000005
+  Item #3, AP 0, Addr 0xF0000FFC, Value 0x000000B1
+21:41:08:727 (19/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0xF0000FD0, End Addr 0xF0000FEF, "DAP Read Memory Block - Success" - ID 9
+  Item #0, AP 0, Addr 0xF0000FD0, Value 0x00000004
+  Item #1, AP 0, Addr 0xF0000FD4, Value 0x00000000
+  Item #2, AP 0, Addr 0xF0000FD8, Value 0x00000000
+  Item #3, AP 0, Addr 0xF0000FDC, Value 0x00000000
+  Item #4, AP 0, Addr 0xF0000FE0, Value 0x000000C1
+  Item #5, AP 0, Addr 0xF0000FE4, Value 0x000000B4
+  Item #6, AP 0, Addr 0xF0000FE8, Value 0x0000000B
+  Item #7, AP 0, Addr 0xF0000FEC, Value 0x00000000
+21:41:08:727 (19/05/2025) - ROM TABLE: Detected Unknown ROM Table at address 0xF0000000 (PID 0x00000004000BB4C1, CID 0xB105100D)
+21:41:08:729 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xF0000000, Val 0xF00FF003, "DAP Read Memory (32 bit) - Success" - ID 10
+21:41:08:735 (19/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0xE00FFFF0, End Addr 0xE00FFFFF, "DAP Read Memory Block - Success" - ID 11
+  Item #0, AP 0, Addr 0xE00FFFF0, Value 0x0000000D
+  Item #1, AP 0, Addr 0xE00FFFF4, Value 0x00000010
+  Item #2, AP 0, Addr 0xE00FFFF8, Value 0x00000005
+  Item #3, AP 0, Addr 0xE00FFFFC, Value 0x000000B1
+21:41:08:741 (19/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0xE00FFFD0, End Addr 0xE00FFFEF, "DAP Read Memory Block - Success" - ID 12
+  Item #0, AP 0, Addr 0xE00FFFD0, Value 0x00000004
+  Item #1, AP 0, Addr 0xE00FFFD4, Value 0x00000000
+  Item #2, AP 0, Addr 0xE00FFFD8, Value 0x00000000
+  Item #3, AP 0, Addr 0xE00FFFDC, Value 0x00000000
+  Item #4, AP 0, Addr 0xE00FFFE0, Value 0x000000C0
+  Item #5, AP 0, Addr 0xE00FFFE4, Value 0x000000B4
+  Item #6, AP 0, Addr 0xE00FFFE8, Value 0x0000000B
+  Item #7, AP 0, Addr 0xE00FFFEC, Value 0x00000000
+21:41:08:741 (19/05/2025) - ROM TABLE: Detected ROM Table (Cortex-M0+) at address 0xE00FF000 (PID 0x00000004000BB4C0, CID 0xB105100D)
+21:41:08:742 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE00FF000, Val 0xFFF0F003, "DAP Read Memory (32 bit) - Success" - ID 13
+21:41:08:748 (19/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0xE000EFF0, End Addr 0xE000EFFF, "DAP Read Memory Block - Success" - ID 14
+  Item #0, AP 0, Addr 0xE000EFF0, Value 0x0000000D
+  Item #1, AP 0, Addr 0xE000EFF4, Value 0x000000E0
+  Item #2, AP 0, Addr 0xE000EFF8, Value 0x00000005
+  Item #3, AP 0, Addr 0xE000EFFC, Value 0x000000B1
+21:41:08:755 (19/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0xE000EFD0, End Addr 0xE000EFEF, "DAP Read Memory Block - Success" - ID 15
+  Item #0, AP 0, Addr 0xE000EFD0, Value 0x00000004
+  Item #1, AP 0, Addr 0xE000EFD4, Value 0x00000000
+  Item #2, AP 0, Addr 0xE000EFD8, Value 0x00000000
+  Item #3, AP 0, Addr 0xE000EFDC, Value 0x00000000
+  Item #4, AP 0, Addr 0xE000EFE0, Value 0x00000008
+  Item #5, AP 0, Addr 0xE000EFE4, Value 0x000000B0
+  Item #6, AP 0, Addr 0xE000EFE8, Value 0x0000000B
+  Item #7, AP 0, Addr 0xE000EFEC, Value 0x00000000
+21:41:08:757 (19/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE000EDFC, Val 0x01000000, "DAP Write Memory (32 bit) - Success" - ID 16
+21:41:08:757 (19/05/2025) - ROM TABLE: Detected SCS (ARMv6-M) at address 0xE000E000 (PID 0x00000004000BB008, CID 0xB105E00D)
+21:41:08:758 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE00FF004, Val 0xFFF02003, "DAP Read Memory (32 bit) - Success" - ID 17
+21:41:08:764 (19/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0xE0001FF0, End Addr 0xE0001FFF, "DAP Read Memory Block - Success" - ID 18
+  Item #0, AP 0, Addr 0xE0001FF0, Value 0x0000000D
+  Item #1, AP 0, Addr 0xE0001FF4, Value 0x000000E0
+  Item #2, AP 0, Addr 0xE0001FF8, Value 0x00000005
+  Item #3, AP 0, Addr 0xE0001FFC, Value 0x000000B1
+21:41:08:770 (19/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0xE0001FD0, End Addr 0xE0001FEF, "DAP Read Memory Block - Success" - ID 19
+  Item #0, AP 0, Addr 0xE0001FD0, Value 0x00000004
+  Item #1, AP 0, Addr 0xE0001FD4, Value 0x00000000
+  Item #2, AP 0, Addr 0xE0001FD8, Value 0x00000000
+  Item #3, AP 0, Addr 0xE0001FDC, Value 0x00000000
+  Item #4, AP 0, Addr 0xE0001FE0, Value 0x0000000A
+  Item #5, AP 0, Addr 0xE0001FE4, Value 0x000000B0
+  Item #6, AP 0, Addr 0xE0001FE8, Value 0x0000000B
+  Item #7, AP 0, Addr 0xE0001FEC, Value 0x00000000
+21:41:08:771 (19/05/2025) - ROM TABLE: Detected DWT (ARMv6-M) at address 0xE0001000 (PID 0x00000004000BB00A, CID 0xB105E00D)
+21:41:08:772 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE00FF008, Val 0xFFF03003, "DAP Read Memory (32 bit) - Success" - ID 20
+21:41:08:778 (19/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0xE0002FF0, End Addr 0xE0002FFF, "DAP Read Memory Block - Success" - ID 21
+  Item #0, AP 0, Addr 0xE0002FF0, Value 0x0000000D
+  Item #1, AP 0, Addr 0xE0002FF4, Value 0x000000E0
+  Item #2, AP 0, Addr 0xE0002FF8, Value 0x00000005
+  Item #3, AP 0, Addr 0xE0002FFC, Value 0x000000B1
+21:41:08:785 (19/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0xE0002FD0, End Addr 0xE0002FEF, "DAP Read Memory Block - Success" - ID 22
+  Item #0, AP 0, Addr 0xE0002FD0, Value 0x00000004
+  Item #1, AP 0, Addr 0xE0002FD4, Value 0x00000000
+  Item #2, AP 0, Addr 0xE0002FD8, Value 0x00000000
+  Item #3, AP 0, Addr 0xE0002FDC, Value 0x00000000
+  Item #4, AP 0, Addr 0xE0002FE0, Value 0x0000000B
+  Item #5, AP 0, Addr 0xE0002FE4, Value 0x000000B0
+  Item #6, AP 0, Addr 0xE0002FE8, Value 0x0000000B
+  Item #7, AP 0, Addr 0xE0002FEC, Value 0x00000000
+21:41:08:785 (19/05/2025) - ROM TABLE: Detected BPU (ARMv6-M) at address 0xE0002000 (PID 0x00000004000BB00B, CID 0xB105E00D)
+21:41:08:787 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE00FF00C, Val 0x00000000, "DAP Read Memory (32 bit) - Success" - ID 23
+21:41:08:789 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xF0000004, Val 0x00001002, "DAP Read Memory (32 bit) - Success" - ID 24
+21:41:08:791 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xF0000008, Val 0x50402003, "DAP Read Memory (32 bit) - Success" - ID 25
+21:41:08:797 (19/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0x40402FF0, End Addr 0x40402FFF, "DAP Read Memory Block - Success" - ID 26
+  Item #0, AP 0, Addr 0x40402FF0, Value 0x0000000D
+  Item #1, AP 0, Addr 0x40402FF4, Value 0x00000090
+  Item #2, AP 0, Addr 0x40402FF8, Value 0x00000005
+  Item #3, AP 0, Addr 0x40402FFC, Value 0x000000B1
+21:41:08:803 (19/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0x40402FD0, End Addr 0x40402FEF, "DAP Read Memory Block - Success" - ID 27
+  Item #0, AP 0, Addr 0x40402FD0, Value 0x00000004
+  Item #1, AP 0, Addr 0x40402FD4, Value 0x00000000
+  Item #2, AP 0, Addr 0x40402FD8, Value 0x00000000
+  Item #3, AP 0, Addr 0x40402FDC, Value 0x00000000
+  Item #4, AP 0, Addr 0x40402FE0, Value 0x00000032
+  Item #5, AP 0, Addr 0x40402FE4, Value 0x000000B9
+  Item #6, AP 0, Addr 0x40402FE8, Value 0x0000001B
+  Item #7, AP 0, Addr 0x40402FEC, Value 0x00000000
+21:41:08:803 (19/05/2025) - ROM TABLE: Detected MTB-M0+ (Cortex-M0+) at address 0x40402000 (PID 0x00000004001BB932, CID 0xB105900D)
+21:41:08:805 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xF000000C, Val 0x10000002, "DAP Read Memory (32 bit) - Success" - ID 28
+21:41:08:807 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xF0000010, Val 0x00000000, "DAP Read Memory (32 bit) - Success" - ID 29
+21:41:08:807 (19/05/2025) - END SEQUENCE "DebugReadRomTable", "success" - ID 22
+21:41:08:807 (19/05/2025) - START SEQUENCE "_EvalCPUID", "default" - ID 23
+21:41:08:809 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000ED00, Val 0x410CC601, "DAP Read Memory (32 bit) - Success" - ID 30
+21:41:08:809 (19/05/2025) - END SEQUENCE "_EvalCPUID", "success" - ID 24
+21:41:08:811 (19/05/2025) - READ  DP  Access, Addr 0x00000004, Val 0xF0000040, "DAP Read DP - Success" - ID 31
+21:41:08:811 (19/05/2025) - END SEQUENCE "DebugReadTargetFeatures", "success" - ID 25
+21:41:08:811 (19/05/2025) - START SEQUENCE "DebugCoreStart", "default" - ID 26
+21:41:08:813 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x03000000, "DAP Read Memory (32 bit) - Success" - ID 32
+21:41:08:815 (19/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0xA05F0001, "DAP Write Memory (32 bit) - Success" - ID 33
+21:41:08:815 (19/05/2025) - END SEQUENCE "DebugCoreStart", "success" - ID 27
+21:41:08:817 (19/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0xA05F0003, "DAP Write Memory (32 bit) - Success" - ID 34
+21:41:08:817 (19/05/2025) - START SEQUENCE "_WaitForStop", "default" - ID 28
+21:41:08:819 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x01030003, "DAP Read Memory (32 bit) - Success" - ID 35
+21:41:08:819 (19/05/2025) - END SEQUENCE "_WaitForStop", "success" - ID 29
+21:41:08:821 (19/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0xA05F0003, "DAP Write Memory (32 bit) - Success" - ID 36
+21:41:08:821 (19/05/2025) - START SEQUENCE "_InitDebugComponents", "default" - ID 30
+21:41:08:822 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDFC, Val 0x01000000, "DAP Read Memory (32 bit) - Success" - ID 37
+21:41:08:824 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE0002000, Val 0x00000040, "DAP Read Memory (32 bit) - Success" - ID 38
+21:41:08:826 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE0001000, Val 0x20000000, "DAP Read Memory (32 bit) - Success" - ID 39
+21:41:08:828 (19/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE0001024, Val 0x0000001F, "DAP Write Memory (32 bit) - Success" - ID 40
+21:41:08:830 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE0001024, Val 0x0000001F, "DAP Read Memory (32 bit) - Success" - ID 41
+21:41:08:832 (19/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE0001024, Val 0x00000000, "DAP Write Memory (32 bit) - Success" - ID 42
+21:41:08:834 (19/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE0001028, Val 0x00000100, "DAP Write Memory (32 bit) - Success" - ID 43
+21:41:08:836 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE0001028, Val 0x00000000, "DAP Read Memory (32 bit) - Success" - ID 44
+21:41:08:839 (19/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE0001028, Val 0x00000080, "DAP Write Memory (32 bit) - Success" - ID 45
+21:41:08:841 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE0001028, Val 0x00000000, "DAP Read Memory (32 bit) - Success" - ID 46
+21:41:08:842 (19/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE0001028, Val 0x00000000, "DAP Write Memory (32 bit) - Success" - ID 47
+21:41:08:844 (19/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE0001038, Val 0x00000100, "DAP Write Memory (32 bit) - Success" - ID 48
+21:41:08:846 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE0001038, Val 0x00000000, "DAP Read Memory (32 bit) - Success" - ID 49
+21:41:08:848 (19/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE0001038, Val 0x00000080, "DAP Write Memory (32 bit) - Success" - ID 50
+21:41:08:850 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE0001038, Val 0x00000000, "DAP Read Memory (32 bit) - Success" - ID 51
+21:41:08:852 (19/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE0001038, Val 0x00000000, "DAP Write Memory (32 bit) - Success" - ID 52
+21:41:08:855 (19/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE0002000, Val 0x00000002, "DAP Write Memory (32 bit) - Success" - ID 53
+21:41:08:856 (19/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE0001028, Val 0x00000000, "DAP Write Memory (32 bit) - Success" - ID 54
+21:41:08:858 (19/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE0001038, Val 0x00000000, "DAP Write Memory (32 bit) - Success" - ID 55
+21:41:08:858 (19/05/2025) - END SEQUENCE "_InitDebugComponents", "success" - ID 31
+21:41:08:859 (19/05/2025) - END SEQUENCE "InitTarget", "success" - ID 32
+21:41:08:859 (19/05/2025) - START SEQUENCE "ResetCatchSet", "default" - ID 33
+21:41:08:860 (19/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE000EDFC, Val 0x00000001, "DAP Write Memory (32 bit) - Success" - ID 56
+21:41:08:863 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x00030003, "DAP Read Memory (32 bit) - Success" - ID 57
+21:41:08:863 (19/05/2025) - END SEQUENCE "ResetCatchSet", "success" - ID 34
+21:41:08:863 (19/05/2025) - START SEQUENCE "ResetSystem", "default" - ID 35
+21:41:08:864 (19/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE000ED0C, Val 0x05FA0004, "DAP Write Memory (32 bit) - Success" - ID 58
+21:41:08:864 (19/05/2025) - START SEQUENCE "_ResetRecovery", "default" - ID 36
+21:41:08:867 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x03030003, "DAP Read Memory (32 bit) - Success" - ID 59
+21:41:08:868 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x00030003, "DAP Read Memory (32 bit) - Success" - ID 60
+  21:41:08:868 (19/05/2025) - END SEQUENCE "_ResetRecovery", "success" - ID 37
+  21:41:08:868 (19/05/2025) - END SEQUENCE "ResetSystem", "success" - ID 38
+21:41:08:873 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x00030003, "DAP Read Memory (32 bit) - Success" - ID 61
+21:41:08:879 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x00030003, "DAP Read Memory (32 bit) - Success" - ID 62
+21:41:08:880 (19/05/2025) - START SEQUENCE "_WaitForStop", "default" - ID 39
+21:41:08:881 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x00030003, "DAP Read Memory (32 bit) - Success" - ID 63
+  21:41:08:881 (19/05/2025) - END SEQUENCE "_WaitForStop", "success" - ID 40
+  21:41:08:881 (19/05/2025) - START SEQUENCE "ResetCatchClear", "default" - ID 41
+21:41:08:886 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDFC, Val 0x00000001, "DAP Read Memory (32 bit) - Success" - ID 64
+21:41:08:888 (19/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE000EDFC, Val 0x00000000, "DAP Write Memory (32 bit) - Success" - ID 65
+21:41:08:888 (19/05/2025) - END SEQUENCE "ResetCatchClear", "success" - ID 42
+21:41:08:890 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDFC, Val 0x00000000, "DAP Read Memory (32 bit) - Success" - ID 66
+21:41:08:892 (19/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE000EDFC, Val 0x01000000, "DAP Write Memory (32 bit) - Success" - ID 67
+21:41:08:917 (19/05/2025) - WRITE MEM BLOCK Access, AP 0x00000000, Start Addr 0x20200000, End Addr 0x20200293, "DAP Write Memory Block - Success" - ID 68
+  Item #0, AP 0, Addr 0x20200000, Value 0xE00ABE00
+  Item #1, AP 0, Addr 0x20200004, Value 0x062D780D
+  Item #2, AP 0, Addr 0x20200008, Value 0x24084068
+  Item #3, AP 0, Addr 0x2020000C, Value 0xD3000040
+  Item #4, AP 0, Addr 0x20200010, Value 0x1E644058
+  Item #5, AP 0, Addr 0x20200014, Value 0x1C49D1FA
+  Item #6, AP 0, Addr 0x20200018, Value 0x2A001E52
+  Item #7, AP 0, Addr 0x2020001C, Value 0x4770D1F2
+  Item #8, AP 0, Addr 0x20200020, Value 0x7803E005
+  Item #9, AP 0, Addr 0x20200024, Value 0x42931C40
+  Item #10, AP 0, Addr 0x20200028, Value 0x2001D001
+  Item #11, AP 0, Addr 0x2020002C, Value 0x1E494770
+  Item #12, AP 0, Addr 0x20200030, Value 0x2000D2F7
+  Item #13, AP 0, Addr 0x20200034, Value 0x00004770
+  Item #14, AP 0, Addr 0x20200038, Value 0x4813B510
+  Item #15, AP 0, Addr 0x2020003C, Value 0x22076801
+  Item #16, AP 0, Addr 0x20200040, Value 0x60014391
+  Item #17, AP 0, Addr 0x20200044, Value 0x68614C11
+  Item #18, AP 0, Addr 0x20200048, Value 0x22036820
+  Item #19, AP 0, Addr 0x2020004C, Value 0x60204390
+  Item #20, AP 0, Addr 0x20200050, Value 0x04002011
+  Item #21, AP 0, Addr 0x20200054, Value 0x21014008
+  Item #22, AP 0, Addr 0x20200058, Value 0x4290050A
+  Item #23, AP 0, Addr 0x2020005C, Value 0x0409D005
+  Item #24, AP 0, Addr 0x20200060, Value 0xD1044288
+  Item #25, AP 0, Addr 0x20200064, Value 0xF904F000
+  Item #26, AP 0, Addr 0x20200068, Value 0xF000E001
+  Item #27, AP 0, Addr 0x2020006C, Value 0x6860F8ED
+  Item #28, AP 0, Addr 0x20200070, Value 0x4388210F
+  Item #29, AP 0, Addr 0x20200074, Value 0xF0006060
+  Item #30, AP 0, Addr 0x20200078, Value 0x4805F8E7
+  Item #31, AP 0, Addr 0x2020007C, Value 0x22046801
+  Item #32, AP 0, Addr 0x20200080, Value 0x60014391
+  Item #33, AP 0, Addr 0x20200084, Value 0xBD102000
+  Item #34, AP 0, Addr 0x20200088, Value 0x40401300
+  Item #35, AP 0, Addr 0x2020008C, Value 0x400B0100
+  Item #36, AP 0, Addr 0x20200090, Value 0xE000ED10
+  Item #37, AP 0, Addr 0x20200094, Value 0x47702000
+  Item #38, AP 0, Addr 0x20200098, Value 0x4604B5F8
+  Item #39, AP 0, Addr 0x2020009C, Value 0x68004811
+  Item #40, AP 0, Addr 0x202000A0, Value 0x40014911
+  Item #41, AP 0, Addr 0x202000A4, Value 0x4A110AA0
+  Item #42, AP 0, Addr 0x202000A8, Value 0x428A4002
+  Item #43, AP 0, Addr 0x202000AC, Value 0x2001D217
+  Item #44, AP 0, Addr 0x202000B0, Value 0x4E0F0242
+  Item #45, AP 0, Addr 0x202000B4, Value 0x46214630
+  Item #46, AP 0, Addr 0x202000B8, Value 0xF8A8F000
+  Item #47, AP 0, Addr 0x202000BC, Value 0x43C72004
+  Item #48, AP 0, Addr 0x202000C0, Value 0x46282500
+  Item #49, AP 0, Addr 0x202000C4, Value 0xD10B07C0
+  Item #50, AP 0, Addr 0x202000C8, Value 0xD0092F00
+  Item #51, AP 0, Addr 0x202000CC, Value 0x46302240
+  Item #52, AP 0, Addr 0x202000D0, Value 0xF0004621
+  Item #53, AP 0, Addr 0x202000D4, Value 0x1C7FF85F
+  Item #54, AP 0, Addr 0x202000D8, Value 0xF80CF000
+  Item #55, AP 0, Addr 0x202000DC, Value 0x2501E7F2
+  Item #56, AP 0, Addr 0x202000E0, Value 0xBDF84628
+  Item #57, AP 0, Addr 0x202000E4, Value 0x41C40018
+  Item #58, AP 0, Addr 0x202000E8, Value 0x00000FFF
+  Item #59, AP 0, Addr 0x202000EC, Value 0x003FEFFF
+  Item #60, AP 0, Addr 0x202000F0, Value 0x400CD000
+  Item #61, AP 0, Addr 0x202000F4, Value 0x68014804
+  Item #62, AP 0, Addr 0x202000F8, Value 0xD0FC07C9
+  Item #63, AP 0, Addr 0x202000FC, Value 0x21026800
+  Item #64, AP 0, Addr 0x20200100, Value 0x08484001
+  Item #65, AP 0, Addr 0x20200104, Value 0x46C04770
+  Item #66, AP 0, Addr 0x20200108, Value 0x400CE3D0
+  Item #67, AP 0, Addr 0x2020010C, Value 0x4803B580
+  Item #68, AP 0, Addr 0x20200110, Value 0xF84CF000
+  Item #69, AP 0, Addr 0x20200114, Value 0x40482101
+  Item #70, AP 0, Addr 0x20200118, Value 0x46C0BD80
+  Item #71, AP 0, Addr 0x2020011C, Value 0x400CD000
+  Item #72, AP 0, Addr 0x20200120, Value 0x4614B5F8
+  Item #73, AP 0, Addr 0x20200124, Value 0x4606460D
+  Item #74, AP 0, Addr 0x20200128, Value 0x68004815
+  Item #75, AP 0, Addr 0x2020012C, Value 0x40014915
+  Item #76, AP 0, Addr 0x20200130, Value 0x4A150AB0
+  Item #77, AP 0, Addr 0x20200134, Value 0x20014002
+  Item #78, AP 0, Addr 0x20200138, Value 0xD220428A
+  Item #79, AP 0, Addr 0x2020013C, Value 0xD01E2D00
+  Item #80, AP 0, Addr 0x20200140, Value 0x40292107
+  Item #81, AP 0, Addr 0x20200144, Value 0x2101D11B
+  Item #82, AP 0, Addr 0x20200148, Value 0x20004F11
+  Item #83, AP 0, Addr 0x2020014C, Value 0xD0162D00
+  Item #84, AP 0, Addr 0x20200150, Value 0xD01407C9
+  Item #85, AP 0, Addr 0x20200154, Value 0x02422001
+  Item #86, AP 0, Addr 0x20200158, Value 0x4631480C
+  Item #87, AP 0, Addr 0x2020015C, Value 0xF856F000
+  Item #88, AP 0, Addr 0x20200160, Value 0x07406838
+  Item #89, AP 0, Addr 0x20200164, Value 0x4809D4FC
+  Item #90, AP 0, Addr 0x20200168, Value 0x46224631
+  Item #91, AP 0, Addr 0x2020016C, Value 0xF83CF000
+  Item #92, AP 0, Addr 0x20200170, Value 0x34083608
+  Item #93, AP 0, Addr 0x20200174, Value 0xF7FF3D08
+  Item #94, AP 0, Addr 0x20200178, Value 0x4601FFBD
+  Item #95, AP 0, Addr 0x2020017C, Value 0xBDF8E7E5
+  Item #96, AP 0, Addr 0x20200180, Value 0x41C40018
+  Item #97, AP 0, Addr 0x20200184, Value 0x00000FFF
+  Item #98, AP 0, Addr 0x20200188, Value 0x003FEFFF
+  Item #99, AP 0, Addr 0x2020018C, Value 0x400CD000
+  Item #100, AP 0, Addr 0x20200190, Value 0x400CE3D0
+  Item #101, AP 0, Addr 0x20200194, Value 0x2302B510
+  Item #102, AP 0, Addr 0x20200198, Value 0x22114313
+  Item #103, AP 0, Addr 0x2020019C, Value 0x18840212
+  Item #104, AP 0, Addr 0x202001A0, Value 0x62216063
+  Item #105, AP 0, Addr 0x202001A4, Value 0x50812101
+  Item #106, AP 0, Addr 0x202001A8, Value 0x46C0BD10
+  Item #107, AP 0, Addr 0x202001AC, Value 0x490CB510
+  Item #108, AP 0, Addr 0x202001B0, Value 0x600A2200
+  Item #109, AP 0, Addr 0x202001B4, Value 0x43D3604A
+  Item #110, AP 0, Addr 0x202001B8, Value 0x2111640B
+  Item #111, AP 0, Addr 0x202001BC, Value 0x18430209
+  Item #112, AP 0, Addr 0x202001C0, Value 0x605C2452
+  Item #113, AP 0, Addr 0x202001C4, Value 0x2201621A
+  Item #114, AP 0, Addr 0x202001C8, Value 0x49065042
+  Item #115, AP 0, Addr 0x202001CC, Value 0x68011840
+  Item #116, AP 0, Addr 0x202001D0, Value 0xD0FC07C9
+  Item #117, AP 0, Addr 0x202001D4, Value 0x21026800
+  Item #118, AP 0, Addr 0x202001D8, Value 0x08484001
+  Item #119, AP 0, Addr 0x202001DC, Value 0x46C0BD10
+  Item #120, AP 0, Addr 0x202001E0, Value 0x400CE1D0
+  Item #121, AP 0, Addr 0x202001E4, Value 0x000013D0
+  Item #122, AP 0, Addr 0x202001E8, Value 0x2311B570
+  Item #123, AP 0, Addr 0x202001EC, Value 0x18C4021B
+  Item #124, AP 0, Addr 0x202001F0, Value 0x60652501
+  Item #125, AP 0, Addr 0x202001F4, Value 0x62664E04
+  Item #126, AP 0, Addr 0x202001F8, Value 0x68116221
+  Item #127, AP 0, Addr 0x202001FC, Value 0x68516321
+  Item #128, AP 0, Addr 0x20200200, Value 0x50C56361
+  Item #129, AP 0, Addr 0x20200204, Value 0x46C0BD70
+  Item #130, AP 0, Addr 0x20200208, Value 0x000001FF
+  Item #131, AP 0, Addr 0x2020020C, Value 0x4B0DB510
+  Item #132, AP 0, Addr 0x20200210, Value 0x230118C0
+  Item #133, AP 0, Addr 0x20200214, Value 0x42A2029C
+  Item #134, AP 0, Addr 0x20200218, Value 0x025CD00C
+  Item #135, AP 0, Addr 0x2020021C, Value 0xD11042A2
+  Item #136, AP 0, Addr 0x20200220, Value 0x0D090289
+  Item #137, AP 0, Addr 0x20200224, Value 0xD908291F
+  Item #138, AP 0, Addr 0x20200228, Value 0xD80A29FF
+  Item #139, AP 0, Addr 0x2020022C, Value 0x39201D00
+  Item #140, AP 0, Addr 0x20200230, Value 0xE00208C9
+  Item #141, AP 0, Addr 0x20200234, Value 0x04493040
+  Item #142, AP 0, Addr 0x20200238, Value 0x408B0EC9
+  Item #143, AP 0, Addr 0x2020023C, Value 0x43996801
+  Item #144, AP 0, Addr 0x20200240, Value 0xBD106001
+  Item #145, AP 0, Addr 0x20200244, Value 0x000011D0
+  Item #146, AP 0, Addr 0x20200248, Value 0x02812001
+  Item #147, AP 0, Addr 0x2020024C, Value 0x68134A06
+  Item #148, AP 0, Addr 0x20200250, Value 0x6013438B
+  Item #149, AP 0, Addr 0x20200254, Value 0x68510500
+  Item #150, AP 0, Addr 0x20200258, Value 0x60514381
+  Item #151, AP 0, Addr 0x2020025C, Value 0x68014803
+  Item #152, AP 0, Addr 0x20200260, Value 0xD4FC0389
+  Item #153, AP 0, Addr 0x20200264, Value 0x46C04770
+  Item #154, AP 0, Addr 0x20200268, Value 0x400B0100
+  Item #155, AP 0, Addr 0x2020026C, Value 0x400B0204
+  Item #156, AP 0, Addr 0x20200270, Value 0x04002001
+  Item #157, AP 0, Addr 0x20200274, Value 0x680A4904
+  Item #158, AP 0, Addr 0x20200278, Value 0x600A4382
+  Item #159, AP 0, Addr 0x2020027C, Value 0x68014803
+  Item #160, AP 0, Addr 0x20200280, Value 0xD4FC06C9
+  Item #161, AP 0, Addr 0x20200284, Value 0x46C04770
+  Item #162, AP 0, Addr 0x20200288, Value 0x400B0104
+  Item #163, AP 0, Addr 0x2020028C, Value 0x400B0204
+  Item #164, AP 0, Addr 0x20200290, Value 0x00000000
+21:41:08:935 (19/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0x20200000, End Addr 0x20200293, "DAP Read Memory Block - Success" - ID 69
+  Item #0, AP 0, Addr 0x20200000, Value 0xE00ABE00
+  Item #1, AP 0, Addr 0x20200004, Value 0x062D780D
+  Item #2, AP 0, Addr 0x20200008, Value 0x24084068
+  Item #3, AP 0, Addr 0x2020000C, Value 0xD3000040
+  Item #4, AP 0, Addr 0x20200010, Value 0x1E644058
+  Item #5, AP 0, Addr 0x20200014, Value 0x1C49D1FA
+  Item #6, AP 0, Addr 0x20200018, Value 0x2A001E52
+  Item #7, AP 0, Addr 0x2020001C, Value 0x4770D1F2
+  Item #8, AP 0, Addr 0x20200020, Value 0x7803E005
+  Item #9, AP 0, Addr 0x20200024, Value 0x42931C40
+  Item #10, AP 0, Addr 0x20200028, Value 0x2001D001
+  Item #11, AP 0, Addr 0x2020002C, Value 0x1E494770
+  Item #12, AP 0, Addr 0x20200030, Value 0x2000D2F7
+  Item #13, AP 0, Addr 0x20200034, Value 0x00004770
+  Item #14, AP 0, Addr 0x20200038, Value 0x4813B510
+  Item #15, AP 0, Addr 0x2020003C, Value 0x22076801
+  Item #16, AP 0, Addr 0x20200040, Value 0x60014391
+  Item #17, AP 0, Addr 0x20200044, Value 0x68614C11
+  Item #18, AP 0, Addr 0x20200048, Value 0x22036820
+  Item #19, AP 0, Addr 0x2020004C, Value 0x60204390
+  Item #20, AP 0, Addr 0x20200050, Value 0x04002011
+  Item #21, AP 0, Addr 0x20200054, Value 0x21014008
+  Item #22, AP 0, Addr 0x20200058, Value 0x4290050A
+  Item #23, AP 0, Addr 0x2020005C, Value 0x0409D005
+  Item #24, AP 0, Addr 0x20200060, Value 0x028E028B
+  Item #25, AP 0, Addr 0x20200064, Value 0x028E028F
+  Item #26, AP 0, Addr 0x20200068, Value 0x0284028A
+  Item #27, AP 0, Addr 0x2020006C, Value 0x0295028F
+  Item #28, AP 0, Addr 0x20200070, Value 0x0290028E
+  Item #29, AP 0, Addr 0x20200074, Value 0xF0006060
+  Item #30, AP 0, Addr 0x20200078, Value 0x4805F8E7
+  Item #31, AP 0, Addr 0x2020007C, Value 0x22046801
+  Item #32, AP 0, Addr 0x20200080, Value 0x60014391
+  Item #33, AP 0, Addr 0x20200084, Value 0xBD102000
+  Item #34, AP 0, Addr 0x20200088, Value 0x40401300
+  Item #35, AP 0, Addr 0x2020008C, Value 0x400B0100
+  Item #36, AP 0, Addr 0x20200090, Value 0xE000ED10
+  Item #37, AP 0, Addr 0x20200094, Value 0x47702000
+  Item #38, AP 0, Addr 0x20200098, Value 0x4604B5F8
+  Item #39, AP 0, Addr 0x2020009C, Value 0x68004811
+  Item #40, AP 0, Addr 0x202000A0, Value 0x40014911
+  Item #41, AP 0, Addr 0x202000A4, Value 0x4A110AA0
+  Item #42, AP 0, Addr 0x202000A8, Value 0x428A4002
+  Item #43, AP 0, Addr 0x202000AC, Value 0x2001D217
+  Item #44, AP 0, Addr 0x202000B0, Value 0x4E0F0242
+  Item #45, AP 0, Addr 0x202000B4, Value 0x46214630
+  Item #46, AP 0, Addr 0x202000B8, Value 0xF8A8F000
+  Item #47, AP 0, Addr 0x202000BC, Value 0x43C72004
+  Item #48, AP 0, Addr 0x202000C0, Value 0x46282500
+  Item #49, AP 0, Addr 0x202000C4, Value 0xD10B07C0
+  Item #50, AP 0, Addr 0x202000C8, Value 0xD0092F00
+  Item #51, AP 0, Addr 0x202000CC, Value 0x46302240
+  Item #52, AP 0, Addr 0x202000D0, Value 0xF0004621
+  Item #53, AP 0, Addr 0x202000D4, Value 0x1C7FF85F
+  Item #54, AP 0, Addr 0x202000D8, Value 0xF80CF000
+  Item #55, AP 0, Addr 0x202000DC, Value 0x2501E7F2
+  Item #56, AP 0, Addr 0x202000E0, Value 0xBDF84628
+  Item #57, AP 0, Addr 0x202000E4, Value 0x41C40018
+  Item #58, AP 0, Addr 0x202000E8, Value 0x00000FFF
+  Item #59, AP 0, Addr 0x202000EC, Value 0x003FEFFF
+  Item #60, AP 0, Addr 0x202000F0, Value 0x400CD000
+  Item #61, AP 0, Addr 0x202000F4, Value 0x68014804
+  Item #62, AP 0, Addr 0x202000F8, Value 0xD0FC07C9
+  Item #63, AP 0, Addr 0x202000FC, Value 0x21026800
+  Item #64, AP 0, Addr 0x20200100, Value 0x08484001
+  Item #65, AP 0, Addr 0x20200104, Value 0x46C04770
+  Item #66, AP 0, Addr 0x20200108, Value 0x400CE3D0
+  Item #67, AP 0, Addr 0x2020010C, Value 0x4803B580
+  Item #68, AP 0, Addr 0x20200110, Value 0xF84CF000
+  Item #69, AP 0, Addr 0x20200114, Value 0x40482101
+  Item #70, AP 0, Addr 0x20200118, Value 0x46C0BD80
+  Item #71, AP 0, Addr 0x2020011C, Value 0x400CD000
+  Item #72, AP 0, Addr 0x20200120, Value 0x4614B5F8
+  Item #73, AP 0, Addr 0x20200124, Value 0x4606460D
+  Item #74, AP 0, Addr 0x20200128, Value 0x68004815
+  Item #75, AP 0, Addr 0x2020012C, Value 0x40014915
+  Item #76, AP 0, Addr 0x20200130, Value 0x4A150AB0
+  Item #77, AP 0, Addr 0x20200134, Value 0x20014002
+  Item #78, AP 0, Addr 0x20200138, Value 0xD220428A
+  Item #79, AP 0, Addr 0x2020013C, Value 0xD01E2D00
+  Item #80, AP 0, Addr 0x20200140, Value 0x40292107
+  Item #81, AP 0, Addr 0x20200144, Value 0x2101D11B
+  Item #82, AP 0, Addr 0x20200148, Value 0x20004F11
+  Item #83, AP 0, Addr 0x2020014C, Value 0xD0162D00
+  Item #84, AP 0, Addr 0x20200150, Value 0xD01407C9
+  Item #85, AP 0, Addr 0x20200154, Value 0x02422001
+  Item #86, AP 0, Addr 0x20200158, Value 0x4631480C
+  Item #87, AP 0, Addr 0x2020015C, Value 0xF856F000
+  Item #88, AP 0, Addr 0x20200160, Value 0x07406838
+  Item #89, AP 0, Addr 0x20200164, Value 0x4809D4FC
+  Item #90, AP 0, Addr 0x20200168, Value 0x46224631
+  Item #91, AP 0, Addr 0x2020016C, Value 0xF83CF000
+  Item #92, AP 0, Addr 0x20200170, Value 0x34083608
+  Item #93, AP 0, Addr 0x20200174, Value 0xF7FF3D08
+  Item #94, AP 0, Addr 0x20200178, Value 0x4601FFBD
+  Item #95, AP 0, Addr 0x2020017C, Value 0xBDF8E7E5
+  Item #96, AP 0, Addr 0x20200180, Value 0x41C40018
+  Item #97, AP 0, Addr 0x20200184, Value 0x00000FFF
+  Item #98, AP 0, Addr 0x20200188, Value 0x003FEFFF
+  Item #99, AP 0, Addr 0x2020018C, Value 0x400CD000
+  Item #100, AP 0, Addr 0x20200190, Value 0x400CE3D0
+  Item #101, AP 0, Addr 0x20200194, Value 0x2302B510
+  Item #102, AP 0, Addr 0x20200198, Value 0x22114313
+  Item #103, AP 0, Addr 0x2020019C, Value 0x18840212
+  Item #104, AP 0, Addr 0x202001A0, Value 0x62216063
+  Item #105, AP 0, Addr 0x202001A4, Value 0x50812101
+  Item #106, AP 0, Addr 0x202001A8, Value 0x46C0BD10
+  Item #107, AP 0, Addr 0x202001AC, Value 0x490CB510
+  Item #108, AP 0, Addr 0x202001B0, Value 0x600A2200
+  Item #109, AP 0, Addr 0x202001B4, Value 0x43D3604A
+  Item #110, AP 0, Addr 0x202001B8, Value 0x2111640B
+  Item #111, AP 0, Addr 0x202001BC, Value 0x18430209
+  Item #112, AP 0, Addr 0x202001C0, Value 0x605C2452
+  Item #113, AP 0, Addr 0x202001C4, Value 0x2201621A
+  Item #114, AP 0, Addr 0x202001C8, Value 0x49065042
+  Item #115, AP 0, Addr 0x202001CC, Value 0x68011840
+  Item #116, AP 0, Addr 0x202001D0, Value 0xD0FC07C9
+  Item #117, AP 0, Addr 0x202001D4, Value 0x21026800
+  Item #118, AP 0, Addr 0x202001D8, Value 0x08484001
+  Item #119, AP 0, Addr 0x202001DC, Value 0x46C0BD10
+  Item #120, AP 0, Addr 0x202001E0, Value 0x400CE1D0
+  Item #121, AP 0, Addr 0x202001E4, Value 0x000013D0
+  Item #122, AP 0, Addr 0x202001E8, Value 0x2311B570
+  Item #123, AP 0, Addr 0x202001EC, Value 0x18C4021B
+  Item #124, AP 0, Addr 0x202001F0, Value 0x60652501
+  Item #125, AP 0, Addr 0x202001F4, Value 0x62664E04
+  Item #126, AP 0, Addr 0x202001F8, Value 0x68116221
+  Item #127, AP 0, Addr 0x202001FC, Value 0x68516321
+  Item #128, AP 0, Addr 0x20200200, Value 0x50C56361
+  Item #129, AP 0, Addr 0x20200204, Value 0x46C0BD70
+  Item #130, AP 0, Addr 0x20200208, Value 0x000001FF
+  Item #131, AP 0, Addr 0x2020020C, Value 0x4B0DB510
+  Item #132, AP 0, Addr 0x20200210, Value 0x230118C0
+  Item #133, AP 0, Addr 0x20200214, Value 0x42A2029C
+  Item #134, AP 0, Addr 0x20200218, Value 0x025CD00C
+  Item #135, AP 0, Addr 0x2020021C, Value 0xD11042A2
+  Item #136, AP 0, Addr 0x20200220, Value 0x0D090289
+  Item #137, AP 0, Addr 0x20200224, Value 0xD908291F
+  Item #138, AP 0, Addr 0x20200228, Value 0xD80A29FF
+  Item #139, AP 0, Addr 0x2020022C, Value 0x39201D00
+  Item #140, AP 0, Addr 0x20200230, Value 0xE00208C9
+  Item #141, AP 0, Addr 0x20200234, Value 0x04493040
+  Item #142, AP 0, Addr 0x20200238, Value 0x408B0EC9
+  Item #143, AP 0, Addr 0x2020023C, Value 0x43996801
+  Item #144, AP 0, Addr 0x20200240, Value 0xBD106001
+  Item #145, AP 0, Addr 0x20200244, Value 0x000011D0
+  Item #146, AP 0, Addr 0x20200248, Value 0x02812001
+  Item #147, AP 0, Addr 0x2020024C, Value 0x68134A06
+  Item #148, AP 0, Addr 0x20200250, Value 0x6013438B
+  Item #149, AP 0, Addr 0x20200254, Value 0x68510500
+  Item #150, AP 0, Addr 0x20200258, Value 0x60514381
+  Item #151, AP 0, Addr 0x2020025C, Value 0x68014803
+  Item #152, AP 0, Addr 0x20200260, Value 0xD4FC0389
+  Item #153, AP 0, Addr 0x20200264, Value 0x46C04770
+  Item #154, AP 0, Addr 0x20200268, Value 0x400B0100
+  Item #155, AP 0, Addr 0x2020026C, Value 0x400B0204
+  Item #156, AP 0, Addr 0x20200270, Value 0x04002001
+  Item #157, AP 0, Addr 0x20200274, Value 0x680A4904
+  Item #158, AP 0, Addr 0x20200278, Value 0x600A4382
+  Item #159, AP 0, Addr 0x2020027C, Value 0x68014803
+  Item #160, AP 0, Addr 0x20200280, Value 0xD4FC06C9
+  Item #161, AP 0, Addr 0x20200284, Value 0x46C04770
+  Item #162, AP 0, Addr 0x20200288, Value 0x400B0104
+  Item #163, AP 0, Addr 0x2020028C, Value 0x400B0204
+  Item #164, AP 0, Addr 0x20200290, Value 0x00000000
+21:42:06:123 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x00030003, "DAP Read Memory (32 bit) - Success" - ID 70
+21:42:06:381 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x00030003, "DAP Read Memory (32 bit) - Success" - ID 71
+21:42:06:639 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x00030003, "DAP Read Memory (32 bit) - Success" - ID 72
+21:42:06:898 (19/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x00030003, "DAP Read Memory (32 bit) - Success" - ID 73
+21:42:06:995 (19/05/2025) - START SEQUENCE "StopTarget", "default" - ID 43
+21:42:07:002 (19/05/2025) - WRITE MEM BLOCK Access, AP 0x00000000, Start Addr 0xE0002000, End Addr 0xE0002017, "DAP Write Memory Block - Success" - ID 74
+  Item #0, AP 0, Addr 0xE0002000, Value 0x00000002
+  Item #1, AP 0, Addr 0xE0002004, Value 0x00000000
+  Item #2, AP 0, Addr 0xE0002008, Value 0x00000000
+  Item #3, AP 0, Addr 0xE000200C, Value 0x00000000
+  Item #4, AP 0, Addr 0xE0002010, Value 0x00000000
+  Item #5, AP 0, Addr 0xE0002014, Value 0x00000000
+21:42:07:002 (19/05/2025) - START SEQUENCE "_UnInitTrace", "default" - ID 44
+21:42:07:002 (19/05/2025) - END SEQUENCE "_UnInitTrace", "success" - ID 45
+21:42:07:002 (19/05/2025) - START SEQUENCE "DebugPortStop", "default" - ID 46
+21:42:07:004 (19/05/2025) - WRITE DP  Access, Addr 0x00000004, Val 0x00000000, "DAP Write DP - Success" - ID 75
+21:42:07:004 (19/05/2025) - END SEQUENCE "DebugPortStop", "success" - ID 47
+21:42:07:004 (19/05/2025) - START SEQUENCE "UnInitDebugger", "default" - ID 48
+21:42:07:007 (19/05/2025) - END SEQUENCE "UnInitDebugger", "success" - ID 49
+21:42:07:007 (19/05/2025) - START SEQUENCE "_UnInitDriver", "default" - ID 50
+21:42:07:007 (19/05/2025) - END SEQUENCE "_UnInitDriver", "success" - ID 51
+21:42:07:007 (19/05/2025) - END SEQUENCE "StopTarget", "success" - ID 52

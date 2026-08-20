@@ -1,0 +1,143 @@
+<html>
+<body>
+<pre>
+<h1>�Vision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ��Vision V5.38.0.0
+Copyright (C) 2022 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 111 11, 11, LIC=PE7DL-0US96-KPVZY-IDEZS-GR979-GWXGP
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.38.0.0
+Toolchain Path:  D:\keil\ARM\ARMCLANG\Bin
+C Compiler:      ArmClang.exe V6.19
+Assembler:       Armasm.exe V6.19
+Linker/Locator:  ArmLink.exe V6.19
+Library Manager: ArmAr.exe V6.19
+Hex Converter:   FromElf.exe V6.19
+CPU DLL:         SARMCM3.DLL V5.38.0.0
+Dialog DLL:      DARMCM1.DLL V1.19.6.0
+Target DLL:      CMSIS_AGDI.dll V1.33.15.0
+Dialog DLL:      TARMCM1.DLL V1.14.6.0
+ 
+<h2>Project:</h2>
+C:\Users\21740\Desktop\ti_project_send\3_key_drive\keil\gpio_toggle_output_LP_MSPM0G3507_nortos_keil.uvprojx
+Project File Date:  11/25/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V6.19', folder: 'D:\keil\ARM\ARMCLANG\Bin'
+Rebuild target 'gpio_toggle_output_LP_MSPM0G3507_nortos_keil'
+Before Build - User command #1: cmd.exe /C "C:\Users\21740\Desktop\ti_project_send\3_key_drive\keil\../../syscfg.bat 'C:\Users\21740\Desktop\ti_project_send\3_key_drive\keil\' gpio_toggle_output.syscfg"
+Using Sysconfig Tool from "E:\TI1\SYSCONFIG\sysconfig_cli.bat"
+"Update the file located at <sdk path>/tools/keil/syscfg.bat to use a different version"
+Running script...
+Validating...
+info: SPI_0(/ti/driverlib/SPI): Peripheral does not retain register contents in STOP or STANDBY modes. User should take care to save and restore register configuration in application. See Retention Configuration section for more details.
+info: TIMER_0(/ti/driverlib/TIMER): Peripheral does not retain register contents in STOP or STANDBY modes. User should take care to save and restore register configuration in application. See Retention Configuration section for more details.
+Generating Code (gpio_toggle_output.syscfg)...
+Unchanged C:\Users\21740\Desktop\ti_project_send\3_key_drive\ti_msp_dl_config.c...
+Unchanged C:\Users\21740\Desktop\ti_project_send\3_key_drive\ti_msp_dl_config.h...
+Unchanged C:\Users\21740\Desktop\ti_project_send\3_key_drive\Event.dot...
+assembling startup_mspm0g350x_uvision.s...
+compiling gpio_toggle_output.c...
+compiling hw_key.c...
+../app/app_key_task.c(12): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
+                        LCD_ShowChinese(40,0,"<D6>о<B0><U+0530><B5><E7><D7><D3>",RED,WHITE,16,1);
+                                              ^~~~ ~~~~        ~~~~~~~~~~~~~~~~
+../app/app_key_task.c(12): warning: passing 'char[11]' to parameter of type 'unsigned char *' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+                        LCD_ShowChinese(40,0,"<D6>о<B0><U+0530><B5><E7><D7><D3>",RED,WHITE,16,1);
+                                             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../haedware\lcd.h(15): note: passing argument to parameter 's' here
+void LCD_ShowChinese(u16 x,u16 y,u8 *s,u16 fc,u16 bc,u8 sizey,u8 mode);//<CF><D4>ʾ<BA><BA><D7>ִ<AE>
+                                     ^
+../app/app_key_task.c(16): warning: passing 'char[11]' to parameter of type 'const unsigned char *' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+                        LCD_ShowString(40,0,"          ",RED,BLUE,16,0);
+                                            ^~~~~~~~~~~~
+../haedware\lcd.h(22): note: passing argument to parameter 'p' here
+void LCD_ShowString(u16 x,u16 y,const u8 *p,u16 fc,u16 bc,u8 sizey,u8 mode);//<CF><D4>ʾ<D7>ַ<FB><B4><AE>
+                                          ^
+../app/app_key_task.c(29): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
+                        LCD_ShowChinese(40,16,"<D6>о<B0><U+0530><B5><E7><D7><D3>",RED,WHITE,16,1);
+                                               ^~~~ ~~~~        ~~~~~~~~~~~~~~~~
+../app/app_key_task.c(29): warning: passing 'char[11]' to parameter of type 'unsigned char *' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+                        LCD_ShowChinese(40,16,"<D6>о<B0><U+0530><B5><E7><D7><D3>",RED,WHITE,16,1);
+                                              ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../haedware\lcd.h(15): note: passing argument to parameter 's' here
+void LCD_ShowChinese(u16 x,u16 y,u8 *s,u16 fc,u16 bc,u8 sizey,u8 mode);//<CF><D4>ʾ<BA><BA><D7>ִ<AE>
+                                     ^
+../app/app_key_task.c(33): warning: passing 'char[11]' to parameter of type 'const unsigned char *' converts between pointers to integer types where one is of the unique plain 'char' type and the other is not [-Wpointer-sign]
+                        LCD_ShowString(40,16,"          ",RED,BLUE,16,0);
+                                             ^~~~~~~~~~~~
+../haedware\lcd.h(22): note: passing argument to parameter 'p' here
+void LCD_ShowString(u16 x,u16 y,const u8 *p,u16 fc,u16 bc,u8 sizey,u8 mode);//<CF><D4>ʾ<D7>ַ<FB><B4><AE>
+                                          ^
+6 warnings generated.
+compiling app_key_task.c...
+compiling ti_msp_dl_config.c...
+compiling mid_button.c...
+compiling lcd_init.c...
+../haedware/lcd.c(3): warning: In file included from...
+../haedware/lcdfont.h(405): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
+"<D6><D0>",0x20,0x00,0x20,0x00,0x20,0x00,0xFE,0x03,0x22,0x02,0x22,0x02,0x22,0x02,0xFE,0x03,
+ ^~~~~~~~
+../haedware/lcdfont.h(407): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
+"<BE><B0>",0xFC,0x01,0x04,0x01,0xFC,0x01,0x04,0x01,0xFC,0x01,0x20,0x00,0xFF,0x07,0x04,0x01,
+ ^~~~~~~~
+../haedware/lcdfont.h(411): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
+"<B5><E7>",0x10,0x00,0x10,0x00,0xFF,0x01,0x11,0x01,0x11,0x01,0xFF,0x01,0x11,0x01,0x11,0x01,
+ ^~~~~~~~
+../haedware/lcdfont.h(413): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
+"<D7><D3>",0x00,0x00,0xFC,0x01,0x80,0x00,0x40,0x00,0x20,0x00,0x20,0x00,0xFF,0x07,0x20,0x00,
+ ^~~~~~~~
+../haedware/lcdfont.h(427): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
+"<D6><D0>",0x80,0x00,0x80,0x00,0x80,0x00,0x80,0x00,0xFC,0x1F,0x84,0x10,0x84,0x10,0x84,0x10,
+ ^~~~~~~~
+../haedware/lcdfont.h(429): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
+"<BE><B0>",0xF8,0x0F,0x08,0x08,0xF8,0x0F,0x08,0x08,0xF8,0x0F,0x80,0x00,0xFF,0x7F,0x00,0x00,
+ ^~~~~~~~
+../haedware/lcdfont.h(433): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
+"<B5><E7>",0x80,0x00,0x80,0x00,0x80,0x00,0xFC,0x1F,0x84,0x10,0x84,0x10,0x84,0x10,0xFC,0x1F,
+ ^~~~~~~~
+../haedware/lcdfont.h(435): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
+"<D7><D3>",0x00,0x00,0xFE,0x1F,0x00,0x08,0x00,0x04,0x00,0x02,0x80,0x01,0x80,0x00,0xFF,0x7F,
+ ^~~~~~~~
+../haedware/lcdfont.h(449): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
+"<D6><D0>",0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x18,0x00,0x00,0x08,0x00,0x00,0x08,0x00,0x00,
+ ^~~~~~~~
+../haedware/lcdfont.h(455): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
+"<BE><B0>",0x00,0x00,0x00,0x00,0x00,0x00,0x40,0x00,0x06,0xC0,0xFF,0x07,0x40,0x00,0x06,0xC0,
+ ^~~~~~~~
+../haedware/lcdfont.h(467): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
+"<B5><E7>",0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x18,0x00,0x00,0x08,0x00,0x00,0x08,0x00,0x00,
+ ^~~~~~~~
+../haedware/lcdfont.h(473): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
+"<D7><D3>",0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x04,0xF0,0xFF,0x0F,0x00,0x00,0x06,0x00,
+ ^~~~~~~~
+../haedware/lcdfont.h(491): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
+"<D6><D0>",0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x80,0x00,0x00,0x00,0x80,0x01,0x00,
+ ^~~~~~~~
+../haedware/lcdfont.h(499): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
+"<BE><B0>",0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x01,0x80,0x01,
+ ^~~~~~~~
+../haedware/lcdfont.h(515): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
+"<B5><E7>",0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0xC0,0x00,0x00,0x00,0xC0,0x01,0x00,
+ ^~~~~~~~
+../haedware/lcdfont.h(523): warning: illegal character encoding in string literal [-Winvalid-source-encoding]
+"<D7><D3>",0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x00,0x03,
+ ^~~~~~~~
+16 warnings generated.
+compiling lcd.c...
+linking...
+Program Size: Code=7372 RO-data=14932 RW-data=0 ZI-data=2528  
+FromELF: creating hex file...
+".\Objects\gpio_toggle_output_LP_MSPM0G3507_nortos_keil.axf" - 0 Error(s), 22 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+<h2>Collection of Component include folders:</h2>
+
+<h2>Collection of Component Files used:</h2>
+Build Time Elapsed:  00:00:02
+</pre>
+</body>
+</html>

@@ -1,0 +1,1306 @@
+CMSIS_AGDI.DLL - CMSIS-DAP Driver Log
+
+00:53:47:539 (21/05/2025) - START SEQUENCE "InitTarget", "default" - ID 0
+00:53:47:539 (21/05/2025) - START SEQUENCE "InitInternals", "default" - ID 1
+00:53:47:539 (21/05/2025) - START SEQUENCE "InitDriver", "default" - ID 2
+00:53:47:539 (21/05/2025) - END SEQUENCE "InitDriver", "success" - ID 3
+00:53:47:539 (21/05/2025) - START SEQUENCE "InitDebugger", "default" - ID 4
+00:53:47:977 (21/05/2025) - END SEQUENCE "InitDebugger", "success" - ID 5
+00:53:47:977 (21/05/2025) - END SEQUENCE "InitInternals", "success" - ID 6
+00:53:47:977 (21/05/2025) - START SEQUENCE "DebugPortSetup", "calling sequence" - ID 7
+00:53:48:009 (21/05/2025) - READ  DP  Access, Addr 0x00000000, Val 0x6BA02477, "DAP Read DP - Success" - ID 0
+00:53:48:009 (21/05/2025) - END SEQUENCE "DebugPortSetup", "success" - ID 8
+00:53:48:009 (21/05/2025) - START SEQUENCE "DebugGetDeviceList", "default" - ID 9
+00:53:48:013 (21/05/2025) - END SEQUENCE "DebugGetDeviceList", "success" - ID 10
+00:53:48:013 (21/05/2025) - START SEQUENCE "PDSCDebug_DebugGetDeviceNames", "default" - ID 11
+00:53:48:013 (21/05/2025) - END SEQUENCE "PDSCDebug_DebugGetDeviceNames", "success" - ID 12
+  00:53:48:013 (21/05/2025) - START SEQUENCE "DebugPortStart", "calling sequence" - ID 13
+  00:53:48:082 (21/05/2025) - END SEQUENCE "DebugPortStart", "success" - ID 14
+00:53:48:082 (21/05/2025) - START SEQUENCE "DebugReadDAPFeatures", "default" - ID 15
+00:53:48:082 (21/05/2025) - START SEQUENCE "_EvalDPID", "default" - ID 16
+00:53:48:082 (21/05/2025) - END SEQUENCE "_EvalDPID", "success" - ID 17
+00:53:48:084 (21/05/2025) - WRITE DP  Access, Addr 0x00000008, Val 0x00000000, "DAP Write DP - Success" - ID 1
+00:53:48:087 (21/05/2025) - READ  AP  Access, AP 0x00000000, Addr 0x000000FC, Val 0x84770001, "DAP Read AP - Success" - ID 2
+00:53:48:087 (21/05/2025) - READ  AP  Access, AP 0x00000000, Addr 0x000000FC, Val 0x84770001, "SWD Read AP - Success" - ID 3
+00:53:48:091 (21/05/2025) - READ  AP  Access, AP 0x00000000, Addr 0x00000000, Val 0x00800040, "DAP Read AP - Success" - ID 4
+00:53:48:101 (21/05/2025) - WRITE AP  Access, AP 0x00000000, Addr 0x00000000, Val 0x03000052, "DAP Write AP - Success" - ID 5
+00:53:48:101 (21/05/2025) - END SEQUENCE "DebugReadDAPFeatures", "success" - ID 18
+00:53:48:101 (21/05/2025) - START SEQUENCE "DebugDeviceUnlock", "calling sequence" - ID 19
+00:53:48:107 (21/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0x41C40004, End Addr 0x41C40007, "DAP Read Memory Block (32-bit accesses) - Success" - ID 6
+  Item #0, AP 0, Addr 0x41C40004, Value 0x2BB8802F
+00:53:48:107 (21/05/2025) - START SEQUENCE "DebugReadTargetFeatures", "default" - ID 20
+00:53:48:107 (21/05/2025) - START SEQUENCE "DebugReadRomTable", "default" - ID 21
+00:53:48:111 (21/05/2025) - READ  AP  Access, AP 0x00000000, Addr 0x000000F8, Val 0xF0000003, "DAP Read AP - Success" - ID 7
+00:53:48:122 (21/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0xF0000FF0, End Addr 0xF0000FFF, "DAP Read Memory Block - Success" - ID 8
+  Item #0, AP 0, Addr 0xF0000FF0, Value 0x0000000D
+  Item #1, AP 0, Addr 0xF0000FF4, Value 0x00000010
+  Item #2, AP 0, Addr 0xF0000FF8, Value 0x00000005
+  Item #3, AP 0, Addr 0xF0000FFC, Value 0x000000B1
+00:53:48:130 (21/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0xF0000FD0, End Addr 0xF0000FEF, "DAP Read Memory Block - Success" - ID 9
+  Item #0, AP 0, Addr 0xF0000FD0, Value 0x00000004
+  Item #1, AP 0, Addr 0xF0000FD4, Value 0x00000000
+  Item #2, AP 0, Addr 0xF0000FD8, Value 0x00000000
+  Item #3, AP 0, Addr 0xF0000FDC, Value 0x00000000
+  Item #4, AP 0, Addr 0xF0000FE0, Value 0x000000C1
+  Item #5, AP 0, Addr 0xF0000FE4, Value 0x000000B4
+  Item #6, AP 0, Addr 0xF0000FE8, Value 0x0000000B
+  Item #7, AP 0, Addr 0xF0000FEC, Value 0x00000000
+00:53:48:130 (21/05/2025) - ROM TABLE: Detected Unknown ROM Table at address 0xF0000000 (PID 0x00000004000BB4C1, CID 0xB105100D)
+00:53:48:133 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xF0000000, Val 0xF00FF003, "DAP Read Memory (32 bit) - Success" - ID 10
+00:53:48:141 (21/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0xE00FFFF0, End Addr 0xE00FFFFF, "DAP Read Memory Block - Success" - ID 11
+  Item #0, AP 0, Addr 0xE00FFFF0, Value 0x0000000D
+  Item #1, AP 0, Addr 0xE00FFFF4, Value 0x00000010
+  Item #2, AP 0, Addr 0xE00FFFF8, Value 0x00000005
+  Item #3, AP 0, Addr 0xE00FFFFC, Value 0x000000B1
+00:53:48:148 (21/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0xE00FFFD0, End Addr 0xE00FFFEF, "DAP Read Memory Block - Success" - ID 12
+  Item #0, AP 0, Addr 0xE00FFFD0, Value 0x00000004
+  Item #1, AP 0, Addr 0xE00FFFD4, Value 0x00000000
+  Item #2, AP 0, Addr 0xE00FFFD8, Value 0x00000000
+  Item #3, AP 0, Addr 0xE00FFFDC, Value 0x00000000
+  Item #4, AP 0, Addr 0xE00FFFE0, Value 0x000000C0
+  Item #5, AP 0, Addr 0xE00FFFE4, Value 0x000000B4
+  Item #6, AP 0, Addr 0xE00FFFE8, Value 0x0000000B
+  Item #7, AP 0, Addr 0xE00FFFEC, Value 0x00000000
+00:53:48:148 (21/05/2025) - ROM TABLE: Detected ROM Table (Cortex-M0+) at address 0xE00FF000 (PID 0x00000004000BB4C0, CID 0xB105100D)
+00:53:48:151 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE00FF000, Val 0xFFF0F003, "DAP Read Memory (32 bit) - Success" - ID 13
+00:53:48:158 (21/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0xE000EFF0, End Addr 0xE000EFFF, "DAP Read Memory Block - Success" - ID 14
+  Item #0, AP 0, Addr 0xE000EFF0, Value 0x0000000D
+  Item #1, AP 0, Addr 0xE000EFF4, Value 0x000000E0
+  Item #2, AP 0, Addr 0xE000EFF8, Value 0x00000005
+  Item #3, AP 0, Addr 0xE000EFFC, Value 0x000000B1
+00:53:48:166 (21/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0xE000EFD0, End Addr 0xE000EFEF, "DAP Read Memory Block - Success" - ID 15
+  Item #0, AP 0, Addr 0xE000EFD0, Value 0x00000004
+  Item #1, AP 0, Addr 0xE000EFD4, Value 0x00000000
+  Item #2, AP 0, Addr 0xE000EFD8, Value 0x00000000
+  Item #3, AP 0, Addr 0xE000EFDC, Value 0x00000000
+  Item #4, AP 0, Addr 0xE000EFE0, Value 0x00000008
+  Item #5, AP 0, Addr 0xE000EFE4, Value 0x000000B0
+  Item #6, AP 0, Addr 0xE000EFE8, Value 0x0000000B
+  Item #7, AP 0, Addr 0xE000EFEC, Value 0x00000000
+00:53:48:170 (21/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE000EDFC, Val 0x01000000, "DAP Write Memory (32 bit) - Success" - ID 16
+00:53:48:170 (21/05/2025) - ROM TABLE: Detected SCS (ARMv6-M) at address 0xE000E000 (PID 0x00000004000BB008, CID 0xB105E00D)
+00:53:48:172 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE00FF004, Val 0xFFF02003, "DAP Read Memory (32 bit) - Success" - ID 17
+00:53:48:180 (21/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0xE0001FF0, End Addr 0xE0001FFF, "DAP Read Memory Block - Success" - ID 18
+  Item #0, AP 0, Addr 0xE0001FF0, Value 0x0000000D
+  Item #1, AP 0, Addr 0xE0001FF4, Value 0x000000E0
+  Item #2, AP 0, Addr 0xE0001FF8, Value 0x00000005
+  Item #3, AP 0, Addr 0xE0001FFC, Value 0x000000B1
+00:53:48:187 (21/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0xE0001FD0, End Addr 0xE0001FEF, "DAP Read Memory Block - Success" - ID 19
+  Item #0, AP 0, Addr 0xE0001FD0, Value 0x00000004
+  Item #1, AP 0, Addr 0xE0001FD4, Value 0x00000000
+  Item #2, AP 0, Addr 0xE0001FD8, Value 0x00000000
+  Item #3, AP 0, Addr 0xE0001FDC, Value 0x00000000
+  Item #4, AP 0, Addr 0xE0001FE0, Value 0x0000000A
+  Item #5, AP 0, Addr 0xE0001FE4, Value 0x000000B0
+  Item #6, AP 0, Addr 0xE0001FE8, Value 0x0000000B
+  Item #7, AP 0, Addr 0xE0001FEC, Value 0x00000000
+00:53:48:187 (21/05/2025) - ROM TABLE: Detected DWT (ARMv6-M) at address 0xE0001000 (PID 0x00000004000BB00A, CID 0xB105E00D)
+00:53:48:190 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE00FF008, Val 0xFFF03003, "DAP Read Memory (32 bit) - Success" - ID 20
+00:53:48:197 (21/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0xE0002FF0, End Addr 0xE0002FFF, "DAP Read Memory Block - Success" - ID 21
+  Item #0, AP 0, Addr 0xE0002FF0, Value 0x0000000D
+  Item #1, AP 0, Addr 0xE0002FF4, Value 0x000000E0
+  Item #2, AP 0, Addr 0xE0002FF8, Value 0x00000005
+  Item #3, AP 0, Addr 0xE0002FFC, Value 0x000000B1
+00:53:48:204 (21/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0xE0002FD0, End Addr 0xE0002FEF, "DAP Read Memory Block - Success" - ID 22
+  Item #0, AP 0, Addr 0xE0002FD0, Value 0x00000004
+  Item #1, AP 0, Addr 0xE0002FD4, Value 0x00000000
+  Item #2, AP 0, Addr 0xE0002FD8, Value 0x00000000
+  Item #3, AP 0, Addr 0xE0002FDC, Value 0x00000000
+  Item #4, AP 0, Addr 0xE0002FE0, Value 0x0000000B
+  Item #5, AP 0, Addr 0xE0002FE4, Value 0x000000B0
+  Item #6, AP 0, Addr 0xE0002FE8, Value 0x0000000B
+  Item #7, AP 0, Addr 0xE0002FEC, Value 0x00000000
+00:53:48:206 (21/05/2025) - ROM TABLE: Detected BPU (ARMv6-M) at address 0xE0002000 (PID 0x00000004000BB00B, CID 0xB105E00D)
+00:53:48:208 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE00FF00C, Val 0x00000000, "DAP Read Memory (32 bit) - Success" - ID 23
+00:53:48:210 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xF0000004, Val 0x00001002, "DAP Read Memory (32 bit) - Success" - ID 24
+00:53:48:214 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xF0000008, Val 0x50402003, "DAP Read Memory (32 bit) - Success" - ID 25
+00:53:48:221 (21/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0x40402FF0, End Addr 0x40402FFF, "DAP Read Memory Block - Success" - ID 26
+  Item #0, AP 0, Addr 0x40402FF0, Value 0x0000000D
+  Item #1, AP 0, Addr 0x40402FF4, Value 0x00000090
+  Item #2, AP 0, Addr 0x40402FF8, Value 0x00000005
+  Item #3, AP 0, Addr 0x40402FFC, Value 0x000000B1
+00:53:48:229 (21/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0x40402FD0, End Addr 0x40402FEF, "DAP Read Memory Block - Success" - ID 27
+  Item #0, AP 0, Addr 0x40402FD0, Value 0x00000004
+  Item #1, AP 0, Addr 0x40402FD4, Value 0x00000000
+  Item #2, AP 0, Addr 0x40402FD8, Value 0x00000000
+  Item #3, AP 0, Addr 0x40402FDC, Value 0x00000000
+  Item #4, AP 0, Addr 0x40402FE0, Value 0x00000032
+  Item #5, AP 0, Addr 0x40402FE4, Value 0x000000B9
+  Item #6, AP 0, Addr 0x40402FE8, Value 0x0000001B
+  Item #7, AP 0, Addr 0x40402FEC, Value 0x00000000
+00:53:48:229 (21/05/2025) - ROM TABLE: Detected MTB-M0+ (Cortex-M0+) at address 0x40402000 (PID 0x00000004001BB932, CID 0xB105900D)
+00:53:48:232 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xF000000C, Val 0x10000002, "DAP Read Memory (32 bit) - Success" - ID 28
+00:53:48:235 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xF0000010, Val 0x00000000, "DAP Read Memory (32 bit) - Success" - ID 29
+00:53:48:235 (21/05/2025) - END SEQUENCE "DebugReadRomTable", "success" - ID 22
+00:53:48:235 (21/05/2025) - START SEQUENCE "_EvalCPUID", "default" - ID 23
+00:53:48:238 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000ED00, Val 0x410CC601, "DAP Read Memory (32 bit) - Success" - ID 30
+00:53:48:239 (21/05/2025) - END SEQUENCE "_EvalCPUID", "success" - ID 24
+00:53:48:240 (21/05/2025) - READ  DP  Access, Addr 0x00000004, Val 0xF0000040, "DAP Read DP - Success" - ID 31
+00:53:48:241 (21/05/2025) - END SEQUENCE "DebugReadTargetFeatures", "success" - ID 25
+00:53:48:241 (21/05/2025) - START SEQUENCE "DebugCoreStart", "default" - ID 26
+00:53:48:243 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x03000000, "DAP Read Memory (32 bit) - Success" - ID 32
+00:53:48:246 (21/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0xA05F0001, "DAP Write Memory (32 bit) - Success" - ID 33
+00:53:48:246 (21/05/2025) - END SEQUENCE "DebugCoreStart", "success" - ID 27
+00:53:48:249 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDFC, Val 0x01000000, "DAP Read Memory (32 bit) - Success" - ID 34
+00:53:48:252 (21/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE000EDFC, Val 0x01000001, "DAP Write Memory (32 bit) - Success" - ID 35
+00:53:48:255 (21/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0xA05F0003, "DAP Write Memory (32 bit) - Success" - ID 36
+00:53:48:255 (21/05/2025) - START SEQUENCE "_WaitForStop", "default" - ID 28
+00:53:48:258 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x01030003, "DAP Read Memory (32 bit) - Success" - ID 37
+00:53:48:258 (21/05/2025) - END SEQUENCE "_WaitForStop", "success" - ID 29
+00:53:48:261 (21/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0xA05F0003, "DAP Write Memory (32 bit) - Success" - ID 38
+00:53:48:261 (21/05/2025) - START SEQUENCE "_InitDebugComponents", "default" - ID 30
+00:53:48:264 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDFC, Val 0x01000001, "DAP Read Memory (32 bit) - Success" - ID 39
+00:53:48:267 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE0002000, Val 0x00000040, "DAP Read Memory (32 bit) - Success" - ID 40
+00:53:48:270 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE0001000, Val 0x20000000, "DAP Read Memory (32 bit) - Success" - ID 41
+00:53:48:274 (21/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE0001024, Val 0x0000001F, "DAP Write Memory (32 bit) - Success" - ID 42
+00:53:48:277 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE0001024, Val 0x0000001F, "DAP Read Memory (32 bit) - Success" - ID 43
+00:53:48:279 (21/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE0001024, Val 0x00000000, "DAP Write Memory (32 bit) - Success" - ID 44
+00:53:48:283 (21/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE0001028, Val 0x00000100, "DAP Write Memory (32 bit) - Success" - ID 45
+00:53:48:286 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE0001028, Val 0x00000000, "DAP Read Memory (32 bit) - Success" - ID 46
+00:53:48:288 (21/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE0001028, Val 0x00000080, "DAP Write Memory (32 bit) - Success" - ID 47
+00:53:48:291 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE0001028, Val 0x00000000, "DAP Read Memory (32 bit) - Success" - ID 48
+00:53:48:294 (21/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE0001028, Val 0x00000000, "DAP Write Memory (32 bit) - Success" - ID 49
+00:53:48:297 (21/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE0001038, Val 0x00000100, "DAP Write Memory (32 bit) - Success" - ID 50
+00:53:48:301 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE0001038, Val 0x00000000, "DAP Read Memory (32 bit) - Success" - ID 51
+00:53:48:303 (21/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE0001038, Val 0x00000080, "DAP Write Memory (32 bit) - Success" - ID 52
+00:53:48:307 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE0001038, Val 0x00000000, "DAP Read Memory (32 bit) - Success" - ID 53
+00:53:48:309 (21/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE0001038, Val 0x00000000, "DAP Write Memory (32 bit) - Success" - ID 54
+00:53:48:312 (21/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE0002000, Val 0x00000002, "DAP Write Memory (32 bit) - Success" - ID 55
+00:53:48:315 (21/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE0001028, Val 0x00000000, "DAP Write Memory (32 bit) - Success" - ID 56
+00:53:48:318 (21/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE0001038, Val 0x00000000, "DAP Write Memory (32 bit) - Success" - ID 57
+00:53:48:318 (21/05/2025) - END SEQUENCE "_InitDebugComponents", "success" - ID 31
+00:53:48:319 (21/05/2025) - END SEQUENCE "InitTarget", "success" - ID 32
+00:53:48:319 (21/05/2025) - START SEQUENCE "ResetCatchSet", "default" - ID 33
+00:53:48:322 (21/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE000EDFC, Val 0x00000001, "DAP Write Memory (32 bit) - Success" - ID 58
+00:53:48:324 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x00030003, "DAP Read Memory (32 bit) - Success" - ID 59
+00:53:48:324 (21/05/2025) - END SEQUENCE "ResetCatchSet", "success" - ID 34
+00:53:48:324 (21/05/2025) - START SEQUENCE "ResetSystem", "default" - ID 35
+00:53:48:327 (21/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE000ED0C, Val 0x05FA0004, "DAP Write Memory (32 bit) - Success" - ID 60
+00:53:48:327 (21/05/2025) - START SEQUENCE "_ResetRecovery", "default" - ID 36
+00:53:48:330 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x03030003, "DAP Read Memory (32 bit) - Success" - ID 61
+00:53:48:333 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x00030003, "DAP Read Memory (32 bit) - Success" - ID 62
+  00:53:48:333 (21/05/2025) - END SEQUENCE "_ResetRecovery", "success" - ID 37
+  00:53:48:333 (21/05/2025) - END SEQUENCE "ResetSystem", "success" - ID 38
+00:53:48:339 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x00030003, "DAP Read Memory (32 bit) - Success" - ID 63
+00:53:48:342 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x00030003, "DAP Read Memory (32 bit) - Success" - ID 64
+00:53:48:342 (21/05/2025) - START SEQUENCE "_WaitForStop", "default" - ID 39
+  00:53:48:342 (21/05/2025) - END SEQUENCE "_WaitForStop", "success" - ID 40
+  00:53:48:342 (21/05/2025) - START SEQUENCE "ResetCatchClear", "default" - ID 41
+00:53:48:355 (21/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE000EDFC, Val 0x00000000, "DAP Write Memory (32 bit) - Success" - ID 65
+00:53:48:355 (21/05/2025) - END SEQUENCE "ResetCatchClear", "success" - ID 42
+00:53:48:357 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDFC, Val 0x00000000, "DAP Read Memory (32 bit) - Success" - ID 66
+00:53:48:360 (21/05/2025) - WRITE MEM Access, AP 0x00000000, Addr 0xE000EDFC, Val 0x01000001, "DAP Write Memory (32 bit) - Success" - ID 67
+00:53:48:588 (21/05/2025) - WRITE MEM BLOCK Access, AP 0x00000000, Start Addr 0x20200000, End Addr 0x20200883, "DAP Write Memory Block - Success" - ID 68
+  Item #0, AP 0, Addr 0x20200000, Value 0xE00ABE00
+  Item #1, AP 0, Addr 0x20200004, Value 0x062D780D
+  Item #2, AP 0, Addr 0x20200008, Value 0x24084068
+  Item #3, AP 0, Addr 0x2020000C, Value 0xD3000040
+  Item #4, AP 0, Addr 0x20200010, Value 0x1E644058
+  Item #5, AP 0, Addr 0x20200014, Value 0x1C49D1FA
+  Item #6, AP 0, Addr 0x20200018, Value 0x2A001E52
+  Item #7, AP 0, Addr 0x2020001C, Value 0x4770D1F2
+  Item #8, AP 0, Addr 0x20200020, Value 0x7803E005
+  Item #9, AP 0, Addr 0x20200024, Value 0x42931C40
+  Item #10, AP 0, Addr 0x20200028, Value 0x2001D001
+  Item #11, AP 0, Addr 0x2020002C, Value 0x1E494770
+  Item #12, AP 0, Addr 0x20200030, Value 0x2000D2F7
+  Item #13, AP 0, Addr 0x20200034, Value 0x00004770
+  Item #14, AP 0, Addr 0x20200038, Value 0x4818B510
+  Item #15, AP 0, Addr 0x2020003C, Value 0x22076801
+  Item #16, AP 0, Addr 0x20200040, Value 0x60014391
+  Item #17, AP 0, Addr 0x20200044, Value 0x49174816
+  Item #18, AP 0, Addr 0x20200048, Value 0x4C176001
+  Item #19, AP 0, Addr 0x2020004C, Value 0x20036821
+  Item #20, AP 0, Addr 0x20200050, Value 0x1F2243C0
+  Item #21, AP 0, Addr 0x20200054, Value 0x40036813
+  Item #22, AP 0, Addr 0x20200058, Value 0x20116013
+  Item #23, AP 0, Addr 0x2020005C, Value 0x40080400
+  Item #24, AP 0, Addr 0x20200060, Value 0x050A2101
+  Item #25, AP 0, Addr 0x20200064, Value 0xD0054290
+  Item #26, AP 0, Addr 0x20200068, Value 0x42880409
+  Item #27, AP 0, Addr 0x2020006C, Value 0xF000D104
+  Item #28, AP 0, Addr 0x20200070, Value 0xE001FA7F
+  Item #29, AP 0, Addr 0x20200074, Value 0xFA5EF000
+  Item #30, AP 0, Addr 0x20200078, Value 0x210F6820
+  Item #31, AP 0, Addr 0x2020007C, Value 0x60204388
+  Item #32, AP 0, Addr 0x20200080, Value 0xFA58F000
+  Item #33, AP 0, Addr 0x20200084, Value 0x68014809
+  Item #34, AP 0, Addr 0x20200088, Value 0x43912204
+  Item #35, AP 0, Addr 0x2020008C, Value 0x49086001
+  Item #36, AP 0, Addr 0x20200090, Value 0x60082002
+  Item #37, AP 0, Addr 0x20200094, Value 0x43C22000
+  Item #38, AP 0, Addr 0x20200098, Value 0xBD10604A
+  Item #39, AP 0, Addr 0x2020009C, Value 0x40401300
+  Item #40, AP 0, Addr 0x202000A0, Value 0x40440800
+  Item #41, AP 0, Addr 0x202000A4, Value 0x26000001
+  Item #42, AP 0, Addr 0x202000A8, Value 0x400B0104
+  Item #43, AP 0, Addr 0x202000AC, Value 0xE000ED10
+  Item #44, AP 0, Addr 0x202000B0, Value 0x40441100
+  Item #45, AP 0, Addr 0x202000B4, Value 0xB085B5F0
+  Item #46, AP 0, Addr 0x202000B8, Value 0x43882101
+  Item #47, AP 0, Addr 0x202000BC, Value 0xD0002802
+  Item #48, AP 0, Addr 0x202000C0, Value 0x9100E0F4
+  Item #49, AP 0, Addr 0x202000C4, Value 0x90040288
+  Item #50, AP 0, Addr 0x202000C8, Value 0x43C82100
+  Item #51, AP 0, Addr 0x202000CC, Value 0x4D7A9001
+  Item #52, AP 0, Addr 0x202000D0, Value 0xE0064C7B
+  Item #53, AP 0, Addr 0x202000D4, Value 0x1C489902
+  Item #54, AP 0, Addr 0x202000D8, Value 0x46012904
+  Item #55, AP 0, Addr 0x202000DC, Value 0xD3004C78
+  Item #56, AP 0, Addr 0x202000E0, Value 0x9102E0DB
+  Item #57, AP 0, Addr 0x202000E4, Value 0x48752318
+  Item #58, AP 0, Addr 0x202000E8, Value 0x46399F01
+  Item #59, AP 0, Addr 0x202000EC, Value 0xF0004622
+  Item #60, AP 0, Addr 0x202000F0, Value 0x4626F9B5
+  Item #61, AP 0, Addr 0x202000F4, Value 0x23164604
+  Item #62, AP 0, Addr 0x202000F8, Value 0x46394870
+  Item #63, AP 0, Addr 0x202000FC, Value 0xF0004A71
+  Item #64, AP 0, Addr 0x20200100, Value 0x4320F9AD
+  Item #65, AP 0, Addr 0x20200104, Value 0xE0CBD100
+  Item #66, AP 0, Addr 0x20200108, Value 0x46204C6A
+  Item #67, AP 0, Addr 0x2020010C, Value 0x9A044631
+  Item #68, AP 0, Addr 0x20200110, Value 0xF9F2F000
+  Item #69, AP 0, Addr 0x20200114, Value 0x46202240
+  Item #70, AP 0, Addr 0x20200118, Value 0xF0004631
+  Item #71, AP 0, Addr 0x2020011C, Value 0x4634F9CF
+  Item #72, AP 0, Addr 0x20200120, Value 0x07C06828
+  Item #73, AP 0, Addr 0x20200124, Value 0x6828D108
+  Item #74, AP 0, Addr 0x20200128, Value 0xD10507C0
+  Item #75, AP 0, Addr 0x2020012C, Value 0x07C06828
+  Item #76, AP 0, Addr 0x20200130, Value 0x6828D102
+  Item #77, AP 0, Addr 0x20200134, Value 0xD0F307C0
+  Item #78, AP 0, Addr 0x20200138, Value 0x07806828
+  Item #79, AP 0, Addr 0x2020013C, Value 0x2240D44D
+  Item #80, AP 0, Addr 0x20200140, Value 0x4621485C
+  Item #81, AP 0, Addr 0x20200144, Value 0xF9BAF000
+  Item #82, AP 0, Addr 0x20200148, Value 0x07C06828
+  Item #83, AP 0, Addr 0x2020014C, Value 0x6828D108
+  Item #84, AP 0, Addr 0x20200150, Value 0xD10507C0
+  Item #85, AP 0, Addr 0x20200154, Value 0x07C06828
+  Item #86, AP 0, Addr 0x20200158, Value 0x6828D102
+  Item #87, AP 0, Addr 0x2020015C, Value 0xD0F307C0
+  Item #88, AP 0, Addr 0x20200160, Value 0x07806828
+  Item #89, AP 0, Addr 0x20200164, Value 0x2240D439
+  Item #90, AP 0, Addr 0x20200168, Value 0x46214852
+  Item #91, AP 0, Addr 0x2020016C, Value 0xF9A6F000
+  Item #92, AP 0, Addr 0x20200170, Value 0x07C06828
+  Item #93, AP 0, Addr 0x20200174, Value 0x6828D108
+  Item #94, AP 0, Addr 0x20200178, Value 0xD10507C0
+  Item #95, AP 0, Addr 0x2020017C, Value 0x07C06828
+  Item #96, AP 0, Addr 0x20200180, Value 0x6828D102
+  Item #97, AP 0, Addr 0x20200184, Value 0xD0F307C0
+  Item #98, AP 0, Addr 0x20200188, Value 0x07806828
+  Item #99, AP 0, Addr 0x2020018C, Value 0x2240D425
+  Item #100, AP 0, Addr 0x20200190, Value 0x46214848
+  Item #101, AP 0, Addr 0x20200194, Value 0xF992F000
+  Item #102, AP 0, Addr 0x20200198, Value 0x07C06828
+  Item #103, AP 0, Addr 0x2020019C, Value 0x6828D108
+  Item #104, AP 0, Addr 0x202001A0, Value 0xD10507C0
+  Item #105, AP 0, Addr 0x202001A4, Value 0x07C06828
+  Item #106, AP 0, Addr 0x202001A8, Value 0x6828D102
+  Item #107, AP 0, Addr 0x202001AC, Value 0xD0F307C0
+  Item #108, AP 0, Addr 0x202001B0, Value 0x07806828
+  Item #109, AP 0, Addr 0x202001B4, Value 0x2240D411
+  Item #110, AP 0, Addr 0x202001B8, Value 0x4621483E
+  Item #111, AP 0, Addr 0x202001BC, Value 0xF97EF000
+  Item #112, AP 0, Addr 0x202001C0, Value 0x07C06828
+  Item #113, AP 0, Addr 0x202001C4, Value 0x6828D108
+  Item #114, AP 0, Addr 0x202001C8, Value 0xD10507C0
+  Item #115, AP 0, Addr 0x202001CC, Value 0x07C06828
+  Item #116, AP 0, Addr 0x202001D0, Value 0x6828D102
+  Item #117, AP 0, Addr 0x202001D4, Value 0xD0F307C0
+  Item #118, AP 0, Addr 0x202001D8, Value 0x27606828
+  Item #119, AP 0, Addr 0x202001DC, Value 0x447E4E3A
+  Item #120, AP 0, Addr 0x202001E0, Value 0x46214834
+  Item #121, AP 0, Addr 0x202001E4, Value 0xF0009A04
+  Item #122, AP 0, Addr 0x202001E8, Value 0x6828F987
+  Item #123, AP 0, Addr 0x202001EC, Value 0xD5080740
+  Item #124, AP 0, Addr 0x202001F0, Value 0x07406828
+  Item #125, AP 0, Addr 0x202001F4, Value 0x6828D505
+  Item #126, AP 0, Addr 0x202001F8, Value 0xD5020740
+  Item #127, AP 0, Addr 0x202001FC, Value 0x07406828
+  Item #128, AP 0, Addr 0x20200200, Value 0x482CD4F3
+  Item #129, AP 0, Addr 0x20200204, Value 0x46324621
+  Item #130, AP 0, Addr 0x20200208, Value 0xF964F000
+  Item #131, AP 0, Addr 0x2020020C, Value 0x07C06828
+  Item #132, AP 0, Addr 0x20200210, Value 0x6828D108
+  Item #133, AP 0, Addr 0x20200214, Value 0xD10507C0
+  Item #134, AP 0, Addr 0x20200218, Value 0x07C06828
+  Item #135, AP 0, Addr 0x2020021C, Value 0x6828D102
+  Item #136, AP 0, Addr 0x20200220, Value 0xD0F307C0
+  Item #137, AP 0, Addr 0x20200224, Value 0x21026828
+  Item #138, AP 0, Addr 0x20200228, Value 0xD0043F08
+  Item #139, AP 0, Addr 0x2020022C, Value 0x34084008
+  Item #140, AP 0, Addr 0x20200230, Value 0x28003608
+  Item #141, AP 0, Addr 0x20200234, Value 0x2758D1D4
+  Item #142, AP 0, Addr 0x20200238, Value 0x447C4C24
+  Item #143, AP 0, Addr 0x2020023C, Value 0x91034E21
+  Item #144, AP 0, Addr 0x20200240, Value 0x4631481C
+  Item #145, AP 0, Addr 0x20200244, Value 0xF0009A04
+  Item #146, AP 0, Addr 0x20200248, Value 0x6828F957
+  Item #147, AP 0, Addr 0x2020024C, Value 0xD5080740
+  Item #148, AP 0, Addr 0x20200250, Value 0x07406828
+  Item #149, AP 0, Addr 0x20200254, Value 0x6828D505
+  Item #150, AP 0, Addr 0x20200258, Value 0xD5020740
+  Item #151, AP 0, Addr 0x2020025C, Value 0x07406828
+  Item #152, AP 0, Addr 0x20200260, Value 0x4814D4F3
+  Item #153, AP 0, Addr 0x20200264, Value 0x46224631
+  Item #154, AP 0, Addr 0x20200268, Value 0xF934F000
+  Item #155, AP 0, Addr 0x2020026C, Value 0x07C06828
+  Item #156, AP 0, Addr 0x20200270, Value 0x6828D108
+  Item #157, AP 0, Addr 0x20200274, Value 0xD10507C0
+  Item #158, AP 0, Addr 0x20200278, Value 0x07C06828
+  Item #159, AP 0, Addr 0x2020027C, Value 0x6828D102
+  Item #160, AP 0, Addr 0x20200280, Value 0xD0F307C0
+  Item #161, AP 0, Addr 0x20200284, Value 0x3F086828
+  Item #162, AP 0, Addr 0x20200288, Value 0xD1009903
+  Item #163, AP 0, Addr 0x2020028C, Value 0x4008E722
+  Item #164, AP 0, Addr 0x20200290, Value 0x34083608
+  Item #165, AP 0, Addr 0x20200294, Value 0xD1D32800
+  Item #166, AP 0, Addr 0x20200298, Value 0x9800E71C
+  Item #167, AP 0, Addr 0x2020029C, Value 0xBDF0B005
+  Item #168, AP 0, Addr 0x202002A0, Value 0x28009802
+  Item #169, AP 0, Addr 0x202002A4, Value 0xD0019800
+  Item #170, AP 0, Addr 0x202002A8, Value 0xBDF0B005
+  Item #171, AP 0, Addr 0x202002AC, Value 0xB0052000
+  Item #172, AP 0, Addr 0x202002B0, Value 0x46C0BDF0
+  Item #173, AP 0, Addr 0x202002B4, Value 0x400CD000
+  Item #174, AP 0, Addr 0x202002B8, Value 0x400CE3D0
+  Item #175, AP 0, Addr 0x202002BC, Value 0x40440000
+  Item #176, AP 0, Addr 0x202002C0, Value 0x41C00000
+  Item #177, AP 0, Addr 0x202002C4, Value 0x41C00100
+  Item #178, AP 0, Addr 0x202002C8, Value 0x000003BE
+  Item #179, AP 0, Addr 0x202002CC, Value 0x000004E2
+  Item #180, AP 0, Addr 0x202002D0, Value 0xB081B5F0
+  Item #181, AP 0, Addr 0x202002D4, Value 0x0A404604
+  Item #182, AP 0, Addr 0x202002D8, Value 0x42884939
+  Item #183, AP 0, Addr 0x202002DC, Value 0x2001D16B
+  Item #184, AP 0, Addr 0x202002E0, Value 0x4E380282
+  Item #185, AP 0, Addr 0x202002E4, Value 0x46214630
+  Item #186, AP 0, Addr 0x202002E8, Value 0xF906F000
+  Item #187, AP 0, Addr 0x202002EC, Value 0x46302240
+  Item #188, AP 0, Addr 0x202002F0, Value 0xF0004621
+  Item #189, AP 0, Addr 0x202002F4, Value 0x4F34F8E3
+  Item #190, AP 0, Addr 0x202002F8, Value 0x07C06838
+  Item #191, AP 0, Addr 0x202002FC, Value 0x6838D108
+  Item #192, AP 0, Addr 0x20200300, Value 0xD10507C0
+  Item #193, AP 0, Addr 0x20200304, Value 0x07C06838
+  Item #194, AP 0, Addr 0x20200308, Value 0x6838D102
+  Item #195, AP 0, Addr 0x2020030C, Value 0xD0F307C0
+  Item #196, AP 0, Addr 0x20200310, Value 0x25006838
+  Item #197, AP 0, Addr 0x20200314, Value 0xD44F0780
+  Item #198, AP 0, Addr 0x20200318, Value 0x46302240
+  Item #199, AP 0, Addr 0x2020031C, Value 0xF0004621
+  Item #200, AP 0, Addr 0x20200320, Value 0x6838F8CD
+  Item #201, AP 0, Addr 0x20200324, Value 0xD10807C0
+  Item #202, AP 0, Addr 0x20200328, Value 0x07C06838
+  Item #203, AP 0, Addr 0x2020032C, Value 0x6838D105
+  Item #204, AP 0, Addr 0x20200330, Value 0xD10207C0
+  Item #205, AP 0, Addr 0x20200334, Value 0x07C06838
+  Item #206, AP 0, Addr 0x20200338, Value 0x6838D0F3
+  Item #207, AP 0, Addr 0x2020033C, Value 0xD43B0780
+  Item #208, AP 0, Addr 0x20200340, Value 0x46302240
+  Item #209, AP 0, Addr 0x20200344, Value 0xF0004621
+  Item #210, AP 0, Addr 0x20200348, Value 0x6838F8B9
+  Item #211, AP 0, Addr 0x2020034C, Value 0xD10807C0
+  Item #212, AP 0, Addr 0x20200350, Value 0x07C06838
+  Item #213, AP 0, Addr 0x20200354, Value 0x6838D105
+  Item #214, AP 0, Addr 0x20200358, Value 0xD10207C0
+  Item #215, AP 0, Addr 0x2020035C, Value 0x07C06838
+  Item #216, AP 0, Addr 0x20200360, Value 0x6838D0F3
+  Item #217, AP 0, Addr 0x20200364, Value 0xD4270780
+  Item #218, AP 0, Addr 0x20200368, Value 0x46302240
+  Item #219, AP 0, Addr 0x2020036C, Value 0xF0004621
+  Item #220, AP 0, Addr 0x20200370, Value 0x6838F8A5
+  Item #221, AP 0, Addr 0x20200374, Value 0xD10807C0
+  Item #222, AP 0, Addr 0x20200378, Value 0x07C06838
+  Item #223, AP 0, Addr 0x2020037C, Value 0x6838D105
+  Item #224, AP 0, Addr 0x20200380, Value 0xD10207C0
+  Item #225, AP 0, Addr 0x20200384, Value 0x07C06838
+  Item #226, AP 0, Addr 0x20200388, Value 0x6838D0F3
+  Item #227, AP 0, Addr 0x2020038C, Value 0xD4130780
+  Item #228, AP 0, Addr 0x20200390, Value 0x46302240
+  Item #229, AP 0, Addr 0x20200394, Value 0xF0004621
+  Item #230, AP 0, Addr 0x20200398, Value 0x6838F891
+  Item #231, AP 0, Addr 0x2020039C, Value 0xD10807C0
+  Item #232, AP 0, Addr 0x202003A0, Value 0x07C06838
+  Item #233, AP 0, Addr 0x202003A4, Value 0x6838D105
+  Item #234, AP 0, Addr 0x202003A8, Value 0xD10207C0
+  Item #235, AP 0, Addr 0x202003AC, Value 0x07C06838
+  Item #236, AP 0, Addr 0x202003B0, Value 0x6838D0F3
+  Item #237, AP 0, Addr 0x202003B4, Value 0x2501E000
+  Item #238, AP 0, Addr 0x202003B8, Value 0xB0014628
+  Item #239, AP 0, Addr 0x202003BC, Value 0x46C0BDF0
+  Item #240, AP 0, Addr 0x202003C0, Value 0x0020E000
+  Item #241, AP 0, Addr 0x202003C4, Value 0x400CD000
+  Item #242, AP 0, Addr 0x202003C8, Value 0x400CE3D0
+  Item #243, AP 0, Addr 0x202003CC, Value 0xB081B5F0
+  Item #244, AP 0, Addr 0x202003D0, Value 0x460D4614
+  Item #245, AP 0, Addr 0x202003D4, Value 0x0A414606
+  Item #246, AP 0, Addr 0x202003D8, Value 0x4A1C2001
+  Item #247, AP 0, Addr 0x202003DC, Value 0xD1334291
+  Item #248, AP 0, Addr 0x202003E0, Value 0xD0312D00
+  Item #249, AP 0, Addr 0x202003E4, Value 0x40292107
+  Item #250, AP 0, Addr 0x202003E8, Value 0x4F1AD12E
+  Item #251, AP 0, Addr 0x202003EC, Value 0x02822001
+  Item #252, AP 0, Addr 0x202003F0, Value 0x46314817
+  Item #253, AP 0, Addr 0x202003F4, Value 0xF880F000
+  Item #254, AP 0, Addr 0x202003F8, Value 0x07406838
+  Item #255, AP 0, Addr 0x202003FC, Value 0x6838D508
+  Item #256, AP 0, Addr 0x20200400, Value 0xD5050740
+  Item #257, AP 0, Addr 0x20200404, Value 0x07406838
+  Item #258, AP 0, Addr 0x20200408, Value 0x6838D502
+  Item #259, AP 0, Addr 0x2020040C, Value 0xD4F30740
+  Item #260, AP 0, Addr 0x20200410, Value 0x4631480F
+  Item #261, AP 0, Addr 0x20200414, Value 0xF0004622
+  Item #262, AP 0, Addr 0x20200418, Value 0x6838F85D
+  Item #263, AP 0, Addr 0x2020041C, Value 0xD10807C0
+  Item #264, AP 0, Addr 0x20200420, Value 0x07C06838
+  Item #265, AP 0, Addr 0x20200424, Value 0x6838D105
+  Item #266, AP 0, Addr 0x20200428, Value 0xD10207C0
+  Item #267, AP 0, Addr 0x2020042C, Value 0x07C06838
+  Item #268, AP 0, Addr 0x20200430, Value 0x6839D0F3
+  Item #269, AP 0, Addr 0x20200434, Value 0x20003D08
+  Item #270, AP 0, Addr 0x20200438, Value 0xD0052D00
+  Item #271, AP 0, Addr 0x2020043C, Value 0x40112202
+  Item #272, AP 0, Addr 0x20200440, Value 0x34083608
+  Item #273, AP 0, Addr 0x20200444, Value 0xD1D12900
+  Item #274, AP 0, Addr 0x20200448, Value 0xBDF0B001
+  Item #275, AP 0, Addr 0x2020044C, Value 0x0020E000
+  Item #276, AP 0, Addr 0x20200450, Value 0x400CD000
+  Item #277, AP 0, Addr 0x20200454, Value 0x400CE3D0
+  Item #278, AP 0, Addr 0x20200458, Value 0x47702000
+  Item #279, AP 0, Addr 0x2020045C, Value 0x4C16B570
+  Item #280, AP 0, Addr 0x20200460, Value 0x19005101
+  Item #281, AP 0, Addr 0x20200464, Value 0xD0242B00
+  Item #282, AP 0, Addr 0x20200468, Value 0x46192403
+  Item #283, AP 0, Addr 0x2020046C, Value 0x1E5D4021
+  Item #284, AP 0, Addr 0x20200470, Value 0xD2012D03
+  Item #285, AP 0, Addr 0x20200474, Value 0xE00E2400
+  Item #286, AP 0, Addr 0x20200478, Value 0x240043A3
+  Item #287, AP 0, Addr 0x2020047C, Value 0x682E4615
+  Item #288, AP 0, Addr 0x20200480, Value 0x686E6046
+  Item #289, AP 0, Addr 0x20200484, Value 0x68AE6046
+  Item #290, AP 0, Addr 0x20200488, Value 0x68EE6046
+  Item #291, AP 0, Addr 0x2020048C, Value 0x35106046
+  Item #292, AP 0, Addr 0x20200490, Value 0x42A31D24
+  Item #293, AP 0, Addr 0x20200494, Value 0x2900D1F3
+  Item #294, AP 0, Addr 0x20200498, Value 0x00A3D00B
+  Item #295, AP 0, Addr 0x2020049C, Value 0x604458D4
+  Item #296, AP 0, Addr 0x202004A0, Value 0xD0062901
+  Item #297, AP 0, Addr 0x202004A4, Value 0x6853189A
+  Item #298, AP 0, Addr 0x202004A8, Value 0x29026043
+  Item #299, AP 0, Addr 0x202004AC, Value 0x6891D001
+  Item #300, AP 0, Addr 0x202004B0, Value 0x68806041
+  Item #301, AP 0, Addr 0x202004B4, Value 0x46C0BD70
+  Item #302, AP 0, Addr 0x202004B8, Value 0x00001104
+  Item #303, AP 0, Addr 0x202004BC, Value 0x2302B510
+  Item #304, AP 0, Addr 0x202004C0, Value 0x22114313
+  Item #305, AP 0, Addr 0x202004C4, Value 0x18840212
+  Item #306, AP 0, Addr 0x202004C8, Value 0x62216063
+  Item #307, AP 0, Addr 0x202004CC, Value 0x50812101
+  Item #308, AP 0, Addr 0x202004D0, Value 0x46C0BD10
+  Item #309, AP 0, Addr 0x202004D4, Value 0x2311B570
+  Item #310, AP 0, Addr 0x202004D8, Value 0x18C4021B
+  Item #311, AP 0, Addr 0x202004DC, Value 0x60652501
+  Item #312, AP 0, Addr 0x202004E0, Value 0x62664E04
+  Item #313, AP 0, Addr 0x202004E4, Value 0x68116221
+  Item #314, AP 0, Addr 0x202004E8, Value 0x68516321
+  Item #315, AP 0, Addr 0x202004EC, Value 0x50C56361
+  Item #316, AP 0, Addr 0x202004F0, Value 0x46C0BD70
+  Item #317, AP 0, Addr 0x202004F4, Value 0x000001FF
+  Item #318, AP 0, Addr 0x202004F8, Value 0x4B0DB510
+  Item #319, AP 0, Addr 0x202004FC, Value 0x230118C0
+  Item #320, AP 0, Addr 0x20200500, Value 0x42A2029C
+  Item #321, AP 0, Addr 0x20200504, Value 0x025CD00C
+  Item #322, AP 0, Addr 0x20200508, Value 0xD11042A2
+  Item #323, AP 0, Addr 0x2020050C, Value 0x0D090289
+  Item #324, AP 0, Addr 0x20200510, Value 0xD908291F
+  Item #325, AP 0, Addr 0x20200514, Value 0xD80A29FF
+  Item #326, AP 0, Addr 0x20200518, Value 0x39201D00
+  Item #327, AP 0, Addr 0x2020051C, Value 0xE00208C9
+  Item #328, AP 0, Addr 0x20200520, Value 0x04493040
+  Item #329, AP 0, Addr 0x20200524, Value 0x408B0EC9
+  Item #330, AP 0, Addr 0x20200528, Value 0x43996801
+  Item #331, AP 0, Addr 0x2020052C, Value 0xBD106001
+  Item #332, AP 0, Addr 0x20200530, Value 0x000011D0
+  Item #333, AP 0, Addr 0x20200534, Value 0x02812001
+  Item #334, AP 0, Addr 0x20200538, Value 0x68134A0B
+  Item #335, AP 0, Addr 0x2020053C, Value 0x6013438B
+  Item #336, AP 0, Addr 0x20200540, Value 0x68530501
+  Item #337, AP 0, Addr 0x20200544, Value 0x6053438B
+  Item #338, AP 0, Addr 0x20200548, Value 0x49080440
+  Item #339, AP 0, Addr 0x2020054C, Value 0x4202680A
+  Item #340, AP 0, Addr 0x20200550, Value 0x680AD008
+  Item #341, AP 0, Addr 0x20200554, Value 0xD0054202
+  Item #342, AP 0, Addr 0x20200558, Value 0x4202680A
+  Item #343, AP 0, Addr 0x2020055C, Value 0x680AD002
+  Item #344, AP 0, Addr 0x20200560, Value 0xD1F34202
+  Item #345, AP 0, Addr 0x20200564, Value 0x46C04770
+  Item #346, AP 0, Addr 0x20200568, Value 0x400B0100
+  Item #347, AP 0, Addr 0x2020056C, Value 0x400B0204
+  Item #348, AP 0, Addr 0x20200570, Value 0x04002001
+  Item #349, AP 0, Addr 0x20200574, Value 0x680A4908
+  Item #350, AP 0, Addr 0x20200578, Value 0x600A4382
+  Item #351, AP 0, Addr 0x2020057C, Value 0x68014807
+  Item #352, AP 0, Addr 0x20200580, Value 0xD50806C9
+  Item #353, AP 0, Addr 0x20200584, Value 0x06C96801
+  Item #354, AP 0, Addr 0x20200588, Value 0x6801D505
+  Item #355, AP 0, Addr 0x2020058C, Value 0xD50206C9
+  Item #356, AP 0, Addr 0x20200590, Value 0x06C96801
+  Item #357, AP 0, Addr 0x20200594, Value 0x4770D4F3
+  Item #358, AP 0, Addr 0x20200598, Value 0x400B0104
+  Item #359, AP 0, Addr 0x2020059C, Value 0x400B0204
+  Item #360, AP 0, Addr 0x202005A0, Value 0x00000001
+  Item #361, AP 0, Addr 0x202005A4, Value 0xAABBAABB
+  Item #362, AP 0, Addr 0x202005A8, Value 0xAABBAABB
+  Item #363, AP 0, Addr 0x202005AC, Value 0xFFFFFFFF
+  Item #364, AP 0, Addr 0x202005B0, Value 0xFFFFFFFF
+  Item #365, AP 0, Addr 0x202005B4, Value 0xFFFFFFFF
+  Item #366, AP 0, Addr 0x202005B8, Value 0xFFFFFFFF
+  Item #367, AP 0, Addr 0x202005BC, Value 0xAABBFFFF
+  Item #368, AP 0, Addr 0x202005C0, Value 0xAABBAABB
+  Item #369, AP 0, Addr 0x202005C4, Value 0xFFFFFFFF
+  Item #370, AP 0, Addr 0x202005C8, Value 0xFFFFFFFF
+  Item #371, AP 0, Addr 0x202005CC, Value 0xFFFFFFFF
+  Item #372, AP 0, Addr 0x202005D0, Value 0xFFFFFFFF
+  Item #373, AP 0, Addr 0x202005D4, Value 0xFFFFFFFF
+  Item #374, AP 0, Addr 0x202005D8, Value 0xFFFFFFFF
+  Item #375, AP 0, Addr 0x202005DC, Value 0xFFFFFFFF
+  Item #376, AP 0, Addr 0x202005E0, Value 0xFFFFFFFF
+  Item #377, AP 0, Addr 0x202005E4, Value 0xFFFFFFFF
+  Item #378, AP 0, Addr 0x202005E8, Value 0xFFFFFFFF
+  Item #379, AP 0, Addr 0x202005EC, Value 0xFFFFFFFF
+  Item #380, AP 0, Addr 0x202005F0, Value 0xFFFFFFFF
+  Item #381, AP 0, Addr 0x202005F4, Value 0xFFFFFFFF
+  Item #382, AP 0, Addr 0x202005F8, Value 0xFFFFFFFF
+  Item #383, AP 0, Addr 0x202005FC, Value 0x1879DAC3
+  Item #384, AP 0, Addr 0x20200600, Value 0x00000000
+  Item #385, AP 0, Addr 0x20200604, Value 0x00000000
+  Item #386, AP 0, Addr 0x20200608, Value 0x00000000
+  Item #387, AP 0, Addr 0x2020060C, Value 0x00000000
+  Item #388, AP 0, Addr 0x20200610, Value 0x00000000
+  Item #389, AP 0, Addr 0x20200614, Value 0x00000000
+  Item #390, AP 0, Addr 0x20200618, Value 0x00000000
+  Item #391, AP 0, Addr 0x2020061C, Value 0x00000000
+  Item #392, AP 0, Addr 0x20200620, Value 0x00000000
+  Item #393, AP 0, Addr 0x20200624, Value 0x00000000
+  Item #394, AP 0, Addr 0x20200628, Value 0x00000000
+  Item #395, AP 0, Addr 0x2020062C, Value 0x00000000
+  Item #396, AP 0, Addr 0x20200630, Value 0x00000000
+  Item #397, AP 0, Addr 0x20200634, Value 0x00000000
+  Item #398, AP 0, Addr 0x20200638, Value 0x00000000
+  Item #399, AP 0, Addr 0x2020063C, Value 0x00000000
+  Item #400, AP 0, Addr 0x20200640, Value 0x00000000
+  Item #401, AP 0, Addr 0x20200644, Value 0x00000000
+  Item #402, AP 0, Addr 0x20200648, Value 0x00000000
+  Item #403, AP 0, Addr 0x2020064C, Value 0x00000000
+  Item #404, AP 0, Addr 0x20200650, Value 0x00000000
+  Item #405, AP 0, Addr 0x20200654, Value 0x00000000
+  Item #406, AP 0, Addr 0x20200658, Value 0x00000000
+  Item #407, AP 0, Addr 0x2020065C, Value 0x00000000
+  Item #408, AP 0, Addr 0x20200660, Value 0x00000000
+  Item #409, AP 0, Addr 0x20200664, Value 0x00000000
+  Item #410, AP 0, Addr 0x20200668, Value 0x00000000
+  Item #411, AP 0, Addr 0x2020066C, Value 0x00000000
+  Item #412, AP 0, Addr 0x20200670, Value 0x00000000
+  Item #413, AP 0, Addr 0x20200674, Value 0x00000000
+  Item #414, AP 0, Addr 0x20200678, Value 0x00000000
+  Item #415, AP 0, Addr 0x2020067C, Value 0x00000000
+  Item #416, AP 0, Addr 0x20200680, Value 0x00000000
+  Item #417, AP 0, Addr 0x20200684, Value 0x00000000
+  Item #418, AP 0, Addr 0x20200688, Value 0x00000000
+  Item #419, AP 0, Addr 0x2020068C, Value 0x00000000
+  Item #420, AP 0, Addr 0x20200690, Value 0x00000000
+  Item #421, AP 0, Addr 0x20200694, Value 0x00000000
+  Item #422, AP 0, Addr 0x20200698, Value 0x00000000
+  Item #423, AP 0, Addr 0x2020069C, Value 0x00000000
+  Item #424, AP 0, Addr 0x202006A0, Value 0x00000000
+  Item #425, AP 0, Addr 0x202006A4, Value 0x00000000
+  Item #426, AP 0, Addr 0x202006A8, Value 0x00000000
+  Item #427, AP 0, Addr 0x202006AC, Value 0x00000000
+  Item #428, AP 0, Addr 0x202006B0, Value 0x00000000
+  Item #429, AP 0, Addr 0x202006B4, Value 0x00000000
+  Item #430, AP 0, Addr 0x202006B8, Value 0x00000000
+  Item #431, AP 0, Addr 0x202006BC, Value 0x00000000
+  Item #432, AP 0, Addr 0x202006C0, Value 0x00000000
+  Item #433, AP 0, Addr 0x202006C4, Value 0x00000000
+  Item #434, AP 0, Addr 0x202006C8, Value 0x00000000
+  Item #435, AP 0, Addr 0x202006CC, Value 0x00000000
+  Item #436, AP 0, Addr 0x202006D0, Value 0x00000000
+  Item #437, AP 0, Addr 0x202006D4, Value 0x00000000
+  Item #438, AP 0, Addr 0x202006D8, Value 0x00000000
+  Item #439, AP 0, Addr 0x202006DC, Value 0x00000000
+  Item #440, AP 0, Addr 0x202006E0, Value 0x00000000
+  Item #441, AP 0, Addr 0x202006E4, Value 0x00000000
+  Item #442, AP 0, Addr 0x202006E8, Value 0x00000000
+  Item #443, AP 0, Addr 0x202006EC, Value 0x00000000
+  Item #444, AP 0, Addr 0x202006F0, Value 0x00000000
+  Item #445, AP 0, Addr 0x202006F4, Value 0x00000000
+  Item #446, AP 0, Addr 0x202006F8, Value 0x00000000
+  Item #447, AP 0, Addr 0x202006FC, Value 0x00000000
+  Item #448, AP 0, Addr 0x20200700, Value 0x00000000
+  Item #449, AP 0, Addr 0x20200704, Value 0x00000000
+  Item #450, AP 0, Addr 0x20200708, Value 0x00000000
+  Item #451, AP 0, Addr 0x2020070C, Value 0x00000000
+  Item #452, AP 0, Addr 0x20200710, Value 0x00000000
+  Item #453, AP 0, Addr 0x20200714, Value 0x00000000
+  Item #454, AP 0, Addr 0x20200718, Value 0x00000000
+  Item #455, AP 0, Addr 0x2020071C, Value 0x00000000
+  Item #456, AP 0, Addr 0x20200720, Value 0x00000001
+  Item #457, AP 0, Addr 0x20200724, Value 0x02150216
+  Item #458, AP 0, Addr 0x20200728, Value 0x03020301
+  Item #459, AP 0, Addr 0x2020072C, Value 0xFFFF12A8
+  Item #460, AP 0, Addr 0x20200730, Value 0xFFFFFFFF
+  Item #461, AP 0, Addr 0x20200734, Value 0xFFFFFFFF
+  Item #462, AP 0, Addr 0x20200738, Value 0xFFFFFFFF
+  Item #463, AP 0, Addr 0x2020073C, Value 0xFFFFFFFF
+  Item #464, AP 0, Addr 0x20200740, Value 0xFFFFFFFF
+  Item #465, AP 0, Addr 0x20200744, Value 0xFFFFFFFF
+  Item #466, AP 0, Addr 0x20200748, Value 0xFFFFFFFF
+  Item #467, AP 0, Addr 0x2020074C, Value 0xFFFFFFFF
+  Item #468, AP 0, Addr 0x20200750, Value 0xFFFFFFFF
+  Item #469, AP 0, Addr 0x20200754, Value 0xFFFFFFFF
+  Item #470, AP 0, Addr 0x20200758, Value 0xFFFFFFFF
+  Item #471, AP 0, Addr 0x2020075C, Value 0xFFFFFFFF
+  Item #472, AP 0, Addr 0x20200760, Value 0xFFFFFFFF
+  Item #473, AP 0, Addr 0x20200764, Value 0xFFFFFFFF
+  Item #474, AP 0, Addr 0x20200768, Value 0xFFFFFFFF
+  Item #475, AP 0, Addr 0x2020076C, Value 0xFFFFFFFF
+  Item #476, AP 0, Addr 0x20200770, Value 0x0048FFFF
+  Item #477, AP 0, Addr 0x20200774, Value 0x0F7DF416
+  Item #478, AP 0, Addr 0x20200778, Value 0x00000000
+  Item #479, AP 0, Addr 0x2020077C, Value 0x00000000
+  Item #480, AP 0, Addr 0x20200780, Value 0x00000000
+  Item #481, AP 0, Addr 0x20200784, Value 0x00000000
+  Item #482, AP 0, Addr 0x20200788, Value 0x00000000
+  Item #483, AP 0, Addr 0x2020078C, Value 0x00000000
+  Item #484, AP 0, Addr 0x20200790, Value 0x00000000
+  Item #485, AP 0, Addr 0x20200794, Value 0x00000000
+  Item #486, AP 0, Addr 0x20200798, Value 0x00000000
+  Item #487, AP 0, Addr 0x2020079C, Value 0x00000000
+  Item #488, AP 0, Addr 0x202007A0, Value 0x00000000
+  Item #489, AP 0, Addr 0x202007A4, Value 0x00000000
+  Item #490, AP 0, Addr 0x202007A8, Value 0x00000000
+  Item #491, AP 0, Addr 0x202007AC, Value 0x00000000
+  Item #492, AP 0, Addr 0x202007B0, Value 0x00000000
+  Item #493, AP 0, Addr 0x202007B4, Value 0x00000000
+  Item #494, AP 0, Addr 0x202007B8, Value 0x00000000
+  Item #495, AP 0, Addr 0x202007BC, Value 0x00000000
+  Item #496, AP 0, Addr 0x202007C0, Value 0x00000000
+  Item #497, AP 0, Addr 0x202007C4, Value 0x00000000
+  Item #498, AP 0, Addr 0x202007C8, Value 0x00000000
+  Item #499, AP 0, Addr 0x202007CC, Value 0x00000000
+  Item #500, AP 0, Addr 0x202007D0, Value 0x00000000
+  Item #501, AP 0, Addr 0x202007D4, Value 0x00000000
+  Item #502, AP 0, Addr 0x202007D8, Value 0x00000000
+  Item #503, AP 0, Addr 0x202007DC, Value 0x00000000
+  Item #504, AP 0, Addr 0x202007E0, Value 0x00000000
+  Item #505, AP 0, Addr 0x202007E4, Value 0x00000000
+  Item #506, AP 0, Addr 0x202007E8, Value 0x00000000
+  Item #507, AP 0, Addr 0x202007EC, Value 0x00000000
+  Item #508, AP 0, Addr 0x202007F0, Value 0x00000000
+  Item #509, AP 0, Addr 0x202007F4, Value 0x00000000
+  Item #510, AP 0, Addr 0x202007F8, Value 0x00000000
+  Item #511, AP 0, Addr 0x202007FC, Value 0x00000000
+  Item #512, AP 0, Addr 0x20200800, Value 0x00000000
+  Item #513, AP 0, Addr 0x20200804, Value 0x00000000
+  Item #514, AP 0, Addr 0x20200808, Value 0x00000000
+  Item #515, AP 0, Addr 0x2020080C, Value 0x00000000
+  Item #516, AP 0, Addr 0x20200810, Value 0x00000000
+  Item #517, AP 0, Addr 0x20200814, Value 0x00000000
+  Item #518, AP 0, Addr 0x20200818, Value 0x00000000
+  Item #519, AP 0, Addr 0x2020081C, Value 0x00000000
+  Item #520, AP 0, Addr 0x20200820, Value 0x00000000
+  Item #521, AP 0, Addr 0x20200824, Value 0x00000000
+  Item #522, AP 0, Addr 0x20200828, Value 0x00000000
+  Item #523, AP 0, Addr 0x2020082C, Value 0x00000000
+  Item #524, AP 0, Addr 0x20200830, Value 0x00000000
+  Item #525, AP 0, Addr 0x20200834, Value 0x00000000
+  Item #526, AP 0, Addr 0x20200838, Value 0x00000000
+  Item #527, AP 0, Addr 0x2020083C, Value 0x00000000
+  Item #528, AP 0, Addr 0x20200840, Value 0x00000000
+  Item #529, AP 0, Addr 0x20200844, Value 0x00000000
+  Item #530, AP 0, Addr 0x20200848, Value 0x00000000
+  Item #531, AP 0, Addr 0x2020084C, Value 0x00000000
+  Item #532, AP 0, Addr 0x20200850, Value 0x00000000
+  Item #533, AP 0, Addr 0x20200854, Value 0x00000000
+  Item #534, AP 0, Addr 0x20200858, Value 0x00000000
+  Item #535, AP 0, Addr 0x2020085C, Value 0x00000000
+  Item #536, AP 0, Addr 0x20200860, Value 0x00000000
+  Item #537, AP 0, Addr 0x20200864, Value 0x00000000
+  Item #538, AP 0, Addr 0x20200868, Value 0x00000000
+  Item #539, AP 0, Addr 0x2020086C, Value 0x00000000
+  Item #540, AP 0, Addr 0x20200870, Value 0x00000000
+  Item #541, AP 0, Addr 0x20200874, Value 0x00000000
+  Item #542, AP 0, Addr 0x20200878, Value 0x00000000
+  Item #543, AP 0, Addr 0x2020087C, Value 0x00000000
+  Item #544, AP 0, Addr 0x20200880, Value 0x00000000
+00:53:48:798 (21/05/2025) - READ  MEM BLOCK Access, AP 0x00000000, Start Addr 0x20200000, End Addr 0x20200883, "DAP Read Memory Block - Success" - ID 69
+  Item #0, AP 0, Addr 0x20200000, Value 0xE00ABE00
+  Item #1, AP 0, Addr 0x20200004, Value 0x062D780D
+  Item #2, AP 0, Addr 0x20200008, Value 0x24084068
+  Item #3, AP 0, Addr 0x2020000C, Value 0xD3000040
+  Item #4, AP 0, Addr 0x20200010, Value 0x1E644058
+  Item #5, AP 0, Addr 0x20200014, Value 0x1C49D1FA
+  Item #6, AP 0, Addr 0x20200018, Value 0x2A001E52
+  Item #7, AP 0, Addr 0x2020001C, Value 0x4770D1F2
+  Item #8, AP 0, Addr 0x20200020, Value 0x7803E005
+  Item #9, AP 0, Addr 0x20200024, Value 0x42931C40
+  Item #10, AP 0, Addr 0x20200028, Value 0x2001D001
+  Item #11, AP 0, Addr 0x2020002C, Value 0x1E494770
+  Item #12, AP 0, Addr 0x20200030, Value 0x2000D2F7
+  Item #13, AP 0, Addr 0x20200034, Value 0x00004770
+  Item #14, AP 0, Addr 0x20200038, Value 0x4818B510
+  Item #15, AP 0, Addr 0x2020003C, Value 0x22076801
+  Item #16, AP 0, Addr 0x20200040, Value 0x60014391
+  Item #17, AP 0, Addr 0x20200044, Value 0x49174816
+  Item #18, AP 0, Addr 0x20200048, Value 0x4C176001
+  Item #19, AP 0, Addr 0x2020004C, Value 0x20036821
+  Item #20, AP 0, Addr 0x20200050, Value 0x1F2243C0
+  Item #21, AP 0, Addr 0x20200054, Value 0x40036813
+  Item #22, AP 0, Addr 0x20200058, Value 0x20116013
+  Item #23, AP 0, Addr 0x2020005C, Value 0x40080400
+  Item #24, AP 0, Addr 0x20200060, Value 0x02940291
+  Item #25, AP 0, Addr 0x20200064, Value 0x02910292
+  Item #26, AP 0, Addr 0x20200068, Value 0x02920295
+  Item #27, AP 0, Addr 0x2020006C, Value 0x02970295
+  Item #28, AP 0, Addr 0x20200070, Value 0x0291028A
+  Item #29, AP 0, Addr 0x20200074, Value 0xFA5EF000
+  Item #30, AP 0, Addr 0x20200078, Value 0x210F6820
+  Item #31, AP 0, Addr 0x2020007C, Value 0x60204388
+  Item #32, AP 0, Addr 0x20200080, Value 0xFA58F000
+  Item #33, AP 0, Addr 0x20200084, Value 0x68014809
+  Item #34, AP 0, Addr 0x20200088, Value 0x43912204
+  Item #35, AP 0, Addr 0x2020008C, Value 0x49086001
+  Item #36, AP 0, Addr 0x20200090, Value 0x60082002
+  Item #37, AP 0, Addr 0x20200094, Value 0x43C22000
+  Item #38, AP 0, Addr 0x20200098, Value 0xBD10604A
+  Item #39, AP 0, Addr 0x2020009C, Value 0x40401300
+  Item #40, AP 0, Addr 0x202000A0, Value 0x40440800
+  Item #41, AP 0, Addr 0x202000A4, Value 0x26000001
+  Item #42, AP 0, Addr 0x202000A8, Value 0x400B0104
+  Item #43, AP 0, Addr 0x202000AC, Value 0xE000ED10
+  Item #44, AP 0, Addr 0x202000B0, Value 0x40441100
+  Item #45, AP 0, Addr 0x202000B4, Value 0xB085B5F0
+  Item #46, AP 0, Addr 0x202000B8, Value 0x43882101
+  Item #47, AP 0, Addr 0x202000BC, Value 0xD0002802
+  Item #48, AP 0, Addr 0x202000C0, Value 0x9100E0F4
+  Item #49, AP 0, Addr 0x202000C4, Value 0x90040288
+  Item #50, AP 0, Addr 0x202000C8, Value 0x43C82100
+  Item #51, AP 0, Addr 0x202000CC, Value 0x4D7A9001
+  Item #52, AP 0, Addr 0x202000D0, Value 0xE0064C7B
+  Item #53, AP 0, Addr 0x202000D4, Value 0x1C489902
+  Item #54, AP 0, Addr 0x202000D8, Value 0x46012904
+  Item #55, AP 0, Addr 0x202000DC, Value 0xD3004C78
+  Item #56, AP 0, Addr 0x202000E0, Value 0x9102E0DB
+  Item #57, AP 0, Addr 0x202000E4, Value 0x48752318
+  Item #58, AP 0, Addr 0x202000E8, Value 0x46399F01
+  Item #59, AP 0, Addr 0x202000EC, Value 0xF0004622
+  Item #60, AP 0, Addr 0x202000F0, Value 0x4626F9B5
+  Item #61, AP 0, Addr 0x202000F4, Value 0x23164604
+  Item #62, AP 0, Addr 0x202000F8, Value 0x46394870
+  Item #63, AP 0, Addr 0x202000FC, Value 0xF0004A71
+  Item #64, AP 0, Addr 0x20200100, Value 0x4320F9AD
+  Item #65, AP 0, Addr 0x20200104, Value 0xE0CBD100
+  Item #66, AP 0, Addr 0x20200108, Value 0x46204C6A
+  Item #67, AP 0, Addr 0x2020010C, Value 0x9A044631
+  Item #68, AP 0, Addr 0x20200110, Value 0xF9F2F000
+  Item #69, AP 0, Addr 0x20200114, Value 0x46202240
+  Item #70, AP 0, Addr 0x20200118, Value 0xF0004631
+  Item #71, AP 0, Addr 0x2020011C, Value 0x4634F9CF
+  Item #72, AP 0, Addr 0x20200120, Value 0x07C06828
+  Item #73, AP 0, Addr 0x20200124, Value 0x6828D108
+  Item #74, AP 0, Addr 0x20200128, Value 0xD10507C0
+  Item #75, AP 0, Addr 0x2020012C, Value 0x07C06828
+  Item #76, AP 0, Addr 0x20200130, Value 0x6828D102
+  Item #77, AP 0, Addr 0x20200134, Value 0xD0F307C0
+  Item #78, AP 0, Addr 0x20200138, Value 0x07806828
+  Item #79, AP 0, Addr 0x2020013C, Value 0x2240D44D
+  Item #80, AP 0, Addr 0x20200140, Value 0x4621485C
+  Item #81, AP 0, Addr 0x20200144, Value 0xF9BAF000
+  Item #82, AP 0, Addr 0x20200148, Value 0x07C06828
+  Item #83, AP 0, Addr 0x2020014C, Value 0x6828D108
+  Item #84, AP 0, Addr 0x20200150, Value 0xD10507C0
+  Item #85, AP 0, Addr 0x20200154, Value 0x07C06828
+  Item #86, AP 0, Addr 0x20200158, Value 0x6828D102
+  Item #87, AP 0, Addr 0x2020015C, Value 0xD0F307C0
+  Item #88, AP 0, Addr 0x20200160, Value 0x07806828
+  Item #89, AP 0, Addr 0x20200164, Value 0x2240D439
+  Item #90, AP 0, Addr 0x20200168, Value 0x46214852
+  Item #91, AP 0, Addr 0x2020016C, Value 0xF9A6F000
+  Item #92, AP 0, Addr 0x20200170, Value 0x07C06828
+  Item #93, AP 0, Addr 0x20200174, Value 0x6828D108
+  Item #94, AP 0, Addr 0x20200178, Value 0xD10507C0
+  Item #95, AP 0, Addr 0x2020017C, Value 0x07C06828
+  Item #96, AP 0, Addr 0x20200180, Value 0x6828D102
+  Item #97, AP 0, Addr 0x20200184, Value 0xD0F307C0
+  Item #98, AP 0, Addr 0x20200188, Value 0x07806828
+  Item #99, AP 0, Addr 0x2020018C, Value 0x2240D425
+  Item #100, AP 0, Addr 0x20200190, Value 0x46214848
+  Item #101, AP 0, Addr 0x20200194, Value 0xF992F000
+  Item #102, AP 0, Addr 0x20200198, Value 0x07C06828
+  Item #103, AP 0, Addr 0x2020019C, Value 0x6828D108
+  Item #104, AP 0, Addr 0x202001A0, Value 0xD10507C0
+  Item #105, AP 0, Addr 0x202001A4, Value 0x07C06828
+  Item #106, AP 0, Addr 0x202001A8, Value 0x6828D102
+  Item #107, AP 0, Addr 0x202001AC, Value 0xD0F307C0
+  Item #108, AP 0, Addr 0x202001B0, Value 0x07806828
+  Item #109, AP 0, Addr 0x202001B4, Value 0x2240D411
+  Item #110, AP 0, Addr 0x202001B8, Value 0x4621483E
+  Item #111, AP 0, Addr 0x202001BC, Value 0xF97EF000
+  Item #112, AP 0, Addr 0x202001C0, Value 0x07C06828
+  Item #113, AP 0, Addr 0x202001C4, Value 0x6828D108
+  Item #114, AP 0, Addr 0x202001C8, Value 0xD10507C0
+  Item #115, AP 0, Addr 0x202001CC, Value 0x07C06828
+  Item #116, AP 0, Addr 0x202001D0, Value 0x6828D102
+  Item #117, AP 0, Addr 0x202001D4, Value 0xD0F307C0
+  Item #118, AP 0, Addr 0x202001D8, Value 0x27606828
+  Item #119, AP 0, Addr 0x202001DC, Value 0x447E4E3A
+  Item #120, AP 0, Addr 0x202001E0, Value 0x46214834
+  Item #121, AP 0, Addr 0x202001E4, Value 0xF0009A04
+  Item #122, AP 0, Addr 0x202001E8, Value 0x6828F987
+  Item #123, AP 0, Addr 0x202001EC, Value 0xD5080740
+  Item #124, AP 0, Addr 0x202001F0, Value 0x07406828
+  Item #125, AP 0, Addr 0x202001F4, Value 0x6828D505
+  Item #126, AP 0, Addr 0x202001F8, Value 0xD5020740
+  Item #127, AP 0, Addr 0x202001FC, Value 0x07406828
+  Item #128, AP 0, Addr 0x20200200, Value 0x482CD4F3
+  Item #129, AP 0, Addr 0x20200204, Value 0x46324621
+  Item #130, AP 0, Addr 0x20200208, Value 0xF964F000
+  Item #131, AP 0, Addr 0x2020020C, Value 0x07C06828
+  Item #132, AP 0, Addr 0x20200210, Value 0x6828D108
+  Item #133, AP 0, Addr 0x20200214, Value 0xD10507C0
+  Item #134, AP 0, Addr 0x20200218, Value 0x07C06828
+  Item #135, AP 0, Addr 0x2020021C, Value 0x6828D102
+  Item #136, AP 0, Addr 0x20200220, Value 0xD0F307C0
+  Item #137, AP 0, Addr 0x20200224, Value 0x21026828
+  Item #138, AP 0, Addr 0x20200228, Value 0xD0043F08
+  Item #139, AP 0, Addr 0x2020022C, Value 0x34084008
+  Item #140, AP 0, Addr 0x20200230, Value 0x28003608
+  Item #141, AP 0, Addr 0x20200234, Value 0x2758D1D4
+  Item #142, AP 0, Addr 0x20200238, Value 0x447C4C24
+  Item #143, AP 0, Addr 0x2020023C, Value 0x91034E21
+  Item #144, AP 0, Addr 0x20200240, Value 0x4631481C
+  Item #145, AP 0, Addr 0x20200244, Value 0xF0009A04
+  Item #146, AP 0, Addr 0x20200248, Value 0x6828F957
+  Item #147, AP 0, Addr 0x2020024C, Value 0xD5080740
+  Item #148, AP 0, Addr 0x20200250, Value 0x07406828
+  Item #149, AP 0, Addr 0x20200254, Value 0x6828D505
+  Item #150, AP 0, Addr 0x20200258, Value 0xD5020740
+  Item #151, AP 0, Addr 0x2020025C, Value 0x07406828
+  Item #152, AP 0, Addr 0x20200260, Value 0x4814D4F3
+  Item #153, AP 0, Addr 0x20200264, Value 0x46224631
+  Item #154, AP 0, Addr 0x20200268, Value 0xF934F000
+  Item #155, AP 0, Addr 0x2020026C, Value 0x07C06828
+  Item #156, AP 0, Addr 0x20200270, Value 0x6828D108
+  Item #157, AP 0, Addr 0x20200274, Value 0xD10507C0
+  Item #158, AP 0, Addr 0x20200278, Value 0x07C06828
+  Item #159, AP 0, Addr 0x2020027C, Value 0x6828D102
+  Item #160, AP 0, Addr 0x20200280, Value 0xD0F307C0
+  Item #161, AP 0, Addr 0x20200284, Value 0x3F086828
+  Item #162, AP 0, Addr 0x20200288, Value 0xD1009903
+  Item #163, AP 0, Addr 0x2020028C, Value 0x4008E722
+  Item #164, AP 0, Addr 0x20200290, Value 0x34083608
+  Item #165, AP 0, Addr 0x20200294, Value 0xD1D32800
+  Item #166, AP 0, Addr 0x20200298, Value 0x9800E71C
+  Item #167, AP 0, Addr 0x2020029C, Value 0xBDF0B005
+  Item #168, AP 0, Addr 0x202002A0, Value 0x28009802
+  Item #169, AP 0, Addr 0x202002A4, Value 0xD0019800
+  Item #170, AP 0, Addr 0x202002A8, Value 0xBDF0B005
+  Item #171, AP 0, Addr 0x202002AC, Value 0xB0052000
+  Item #172, AP 0, Addr 0x202002B0, Value 0x46C0BDF0
+  Item #173, AP 0, Addr 0x202002B4, Value 0x400CD000
+  Item #174, AP 0, Addr 0x202002B8, Value 0x400CE3D0
+  Item #175, AP 0, Addr 0x202002BC, Value 0x40440000
+  Item #176, AP 0, Addr 0x202002C0, Value 0x41C00000
+  Item #177, AP 0, Addr 0x202002C4, Value 0x41C00100
+  Item #178, AP 0, Addr 0x202002C8, Value 0x000003BE
+  Item #179, AP 0, Addr 0x202002CC, Value 0x000004E2
+  Item #180, AP 0, Addr 0x202002D0, Value 0xB081B5F0
+  Item #181, AP 0, Addr 0x202002D4, Value 0x0A404604
+  Item #182, AP 0, Addr 0x202002D8, Value 0x42884939
+  Item #183, AP 0, Addr 0x202002DC, Value 0x2001D16B
+  Item #184, AP 0, Addr 0x202002E0, Value 0x4E380282
+  Item #185, AP 0, Addr 0x202002E4, Value 0x46214630
+  Item #186, AP 0, Addr 0x202002E8, Value 0xF906F000
+  Item #187, AP 0, Addr 0x202002EC, Value 0x46302240
+  Item #188, AP 0, Addr 0x202002F0, Value 0xF0004621
+  Item #189, AP 0, Addr 0x202002F4, Value 0x4F34F8E3
+  Item #190, AP 0, Addr 0x202002F8, Value 0x07C06838
+  Item #191, AP 0, Addr 0x202002FC, Value 0x6838D108
+  Item #192, AP 0, Addr 0x20200300, Value 0xD10507C0
+  Item #193, AP 0, Addr 0x20200304, Value 0x07C06838
+  Item #194, AP 0, Addr 0x20200308, Value 0x6838D102
+  Item #195, AP 0, Addr 0x2020030C, Value 0xD0F307C0
+  Item #196, AP 0, Addr 0x20200310, Value 0x25006838
+  Item #197, AP 0, Addr 0x20200314, Value 0xD44F0780
+  Item #198, AP 0, Addr 0x20200318, Value 0x46302240
+  Item #199, AP 0, Addr 0x2020031C, Value 0xF0004621
+  Item #200, AP 0, Addr 0x20200320, Value 0x6838F8CD
+  Item #201, AP 0, Addr 0x20200324, Value 0xD10807C0
+  Item #202, AP 0, Addr 0x20200328, Value 0x07C06838
+  Item #203, AP 0, Addr 0x2020032C, Value 0x6838D105
+  Item #204, AP 0, Addr 0x20200330, Value 0xD10207C0
+  Item #205, AP 0, Addr 0x20200334, Value 0x07C06838
+  Item #206, AP 0, Addr 0x20200338, Value 0x6838D0F3
+  Item #207, AP 0, Addr 0x2020033C, Value 0xD43B0780
+  Item #208, AP 0, Addr 0x20200340, Value 0x46302240
+  Item #209, AP 0, Addr 0x20200344, Value 0xF0004621
+  Item #210, AP 0, Addr 0x20200348, Value 0x6838F8B9
+  Item #211, AP 0, Addr 0x2020034C, Value 0xD10807C0
+  Item #212, AP 0, Addr 0x20200350, Value 0x07C06838
+  Item #213, AP 0, Addr 0x20200354, Value 0x6838D105
+  Item #214, AP 0, Addr 0x20200358, Value 0xD10207C0
+  Item #215, AP 0, Addr 0x2020035C, Value 0x07C06838
+  Item #216, AP 0, Addr 0x20200360, Value 0x6838D0F3
+  Item #217, AP 0, Addr 0x20200364, Value 0xD4270780
+  Item #218, AP 0, Addr 0x20200368, Value 0x46302240
+  Item #219, AP 0, Addr 0x2020036C, Value 0xF0004621
+  Item #220, AP 0, Addr 0x20200370, Value 0x6838F8A5
+  Item #221, AP 0, Addr 0x20200374, Value 0xD10807C0
+  Item #222, AP 0, Addr 0x20200378, Value 0x07C06838
+  Item #223, AP 0, Addr 0x2020037C, Value 0x6838D105
+  Item #224, AP 0, Addr 0x20200380, Value 0xD10207C0
+  Item #225, AP 0, Addr 0x20200384, Value 0x07C06838
+  Item #226, AP 0, Addr 0x20200388, Value 0x6838D0F3
+  Item #227, AP 0, Addr 0x2020038C, Value 0xD4130780
+  Item #228, AP 0, Addr 0x20200390, Value 0x46302240
+  Item #229, AP 0, Addr 0x20200394, Value 0xF0004621
+  Item #230, AP 0, Addr 0x20200398, Value 0x6838F891
+  Item #231, AP 0, Addr 0x2020039C, Value 0xD10807C0
+  Item #232, AP 0, Addr 0x202003A0, Value 0x07C06838
+  Item #233, AP 0, Addr 0x202003A4, Value 0x6838D105
+  Item #234, AP 0, Addr 0x202003A8, Value 0xD10207C0
+  Item #235, AP 0, Addr 0x202003AC, Value 0x07C06838
+  Item #236, AP 0, Addr 0x202003B0, Value 0x6838D0F3
+  Item #237, AP 0, Addr 0x202003B4, Value 0x2501E000
+  Item #238, AP 0, Addr 0x202003B8, Value 0xB0014628
+  Item #239, AP 0, Addr 0x202003BC, Value 0x46C0BDF0
+  Item #240, AP 0, Addr 0x202003C0, Value 0x0020E000
+  Item #241, AP 0, Addr 0x202003C4, Value 0x400CD000
+  Item #242, AP 0, Addr 0x202003C8, Value 0x400CE3D0
+  Item #243, AP 0, Addr 0x202003CC, Value 0xB081B5F0
+  Item #244, AP 0, Addr 0x202003D0, Value 0x460D4614
+  Item #245, AP 0, Addr 0x202003D4, Value 0x0A414606
+  Item #246, AP 0, Addr 0x202003D8, Value 0x4A1C2001
+  Item #247, AP 0, Addr 0x202003DC, Value 0xD1334291
+  Item #248, AP 0, Addr 0x202003E0, Value 0xD0312D00
+  Item #249, AP 0, Addr 0x202003E4, Value 0x40292107
+  Item #250, AP 0, Addr 0x202003E8, Value 0x4F1AD12E
+  Item #251, AP 0, Addr 0x202003EC, Value 0x02822001
+  Item #252, AP 0, Addr 0x202003F0, Value 0x46314817
+  Item #253, AP 0, Addr 0x202003F4, Value 0xF880F000
+  Item #254, AP 0, Addr 0x202003F8, Value 0x07406838
+  Item #255, AP 0, Addr 0x202003FC, Value 0x6838D508
+  Item #256, AP 0, Addr 0x20200400, Value 0xD5050740
+  Item #257, AP 0, Addr 0x20200404, Value 0x07406838
+  Item #258, AP 0, Addr 0x20200408, Value 0x6838D502
+  Item #259, AP 0, Addr 0x2020040C, Value 0xD4F30740
+  Item #260, AP 0, Addr 0x20200410, Value 0x4631480F
+  Item #261, AP 0, Addr 0x20200414, Value 0xF0004622
+  Item #262, AP 0, Addr 0x20200418, Value 0x6838F85D
+  Item #263, AP 0, Addr 0x2020041C, Value 0xD10807C0
+  Item #264, AP 0, Addr 0x20200420, Value 0x07C06838
+  Item #265, AP 0, Addr 0x20200424, Value 0x6838D105
+  Item #266, AP 0, Addr 0x20200428, Value 0xD10207C0
+  Item #267, AP 0, Addr 0x2020042C, Value 0x07C06838
+  Item #268, AP 0, Addr 0x20200430, Value 0x6839D0F3
+  Item #269, AP 0, Addr 0x20200434, Value 0x20003D08
+  Item #270, AP 0, Addr 0x20200438, Value 0xD0052D00
+  Item #271, AP 0, Addr 0x2020043C, Value 0x40112202
+  Item #272, AP 0, Addr 0x20200440, Value 0x34083608
+  Item #273, AP 0, Addr 0x20200444, Value 0xD1D12900
+  Item #274, AP 0, Addr 0x20200448, Value 0xBDF0B001
+  Item #275, AP 0, Addr 0x2020044C, Value 0x0020E000
+  Item #276, AP 0, Addr 0x20200450, Value 0x400CD000
+  Item #277, AP 0, Addr 0x20200454, Value 0x400CE3D0
+  Item #278, AP 0, Addr 0x20200458, Value 0x47702000
+  Item #279, AP 0, Addr 0x2020045C, Value 0x4C16B570
+  Item #280, AP 0, Addr 0x20200460, Value 0x19005101
+  Item #281, AP 0, Addr 0x20200464, Value 0xD0242B00
+  Item #282, AP 0, Addr 0x20200468, Value 0x46192403
+  Item #283, AP 0, Addr 0x2020046C, Value 0x1E5D4021
+  Item #284, AP 0, Addr 0x20200470, Value 0xD2012D03
+  Item #285, AP 0, Addr 0x20200474, Value 0xE00E2400
+  Item #286, AP 0, Addr 0x20200478, Value 0x240043A3
+  Item #287, AP 0, Addr 0x2020047C, Value 0x682E4615
+  Item #288, AP 0, Addr 0x20200480, Value 0x686E6046
+  Item #289, AP 0, Addr 0x20200484, Value 0x68AE6046
+  Item #290, AP 0, Addr 0x20200488, Value 0x68EE6046
+  Item #291, AP 0, Addr 0x2020048C, Value 0x35106046
+  Item #292, AP 0, Addr 0x20200490, Value 0x42A31D24
+  Item #293, AP 0, Addr 0x20200494, Value 0x2900D1F3
+  Item #294, AP 0, Addr 0x20200498, Value 0x00A3D00B
+  Item #295, AP 0, Addr 0x2020049C, Value 0x604458D4
+  Item #296, AP 0, Addr 0x202004A0, Value 0xD0062901
+  Item #297, AP 0, Addr 0x202004A4, Value 0x6853189A
+  Item #298, AP 0, Addr 0x202004A8, Value 0x29026043
+  Item #299, AP 0, Addr 0x202004AC, Value 0x6891D001
+  Item #300, AP 0, Addr 0x202004B0, Value 0x68806041
+  Item #301, AP 0, Addr 0x202004B4, Value 0x46C0BD70
+  Item #302, AP 0, Addr 0x202004B8, Value 0x00001104
+  Item #303, AP 0, Addr 0x202004BC, Value 0x2302B510
+  Item #304, AP 0, Addr 0x202004C0, Value 0x22114313
+  Item #305, AP 0, Addr 0x202004C4, Value 0x18840212
+  Item #306, AP 0, Addr 0x202004C8, Value 0x62216063
+  Item #307, AP 0, Addr 0x202004CC, Value 0x50812101
+  Item #308, AP 0, Addr 0x202004D0, Value 0x46C0BD10
+  Item #309, AP 0, Addr 0x202004D4, Value 0x2311B570
+  Item #310, AP 0, Addr 0x202004D8, Value 0x18C4021B
+  Item #311, AP 0, Addr 0x202004DC, Value 0x60652501
+  Item #312, AP 0, Addr 0x202004E0, Value 0x62664E04
+  Item #313, AP 0, Addr 0x202004E4, Value 0x68116221
+  Item #314, AP 0, Addr 0x202004E8, Value 0x68516321
+  Item #315, AP 0, Addr 0x202004EC, Value 0x50C56361
+  Item #316, AP 0, Addr 0x202004F0, Value 0x46C0BD70
+  Item #317, AP 0, Addr 0x202004F4, Value 0x000001FF
+  Item #318, AP 0, Addr 0x202004F8, Value 0x4B0DB510
+  Item #319, AP 0, Addr 0x202004FC, Value 0x230118C0
+  Item #320, AP 0, Addr 0x20200500, Value 0x42A2029C
+  Item #321, AP 0, Addr 0x20200504, Value 0x025CD00C
+  Item #322, AP 0, Addr 0x20200508, Value 0xD11042A2
+  Item #323, AP 0, Addr 0x2020050C, Value 0x0D090289
+  Item #324, AP 0, Addr 0x20200510, Value 0xD908291F
+  Item #325, AP 0, Addr 0x20200514, Value 0xD80A29FF
+  Item #326, AP 0, Addr 0x20200518, Value 0x39201D00
+  Item #327, AP 0, Addr 0x2020051C, Value 0xE00208C9
+  Item #328, AP 0, Addr 0x20200520, Value 0x04493040
+  Item #329, AP 0, Addr 0x20200524, Value 0x408B0EC9
+  Item #330, AP 0, Addr 0x20200528, Value 0x43996801
+  Item #331, AP 0, Addr 0x2020052C, Value 0xBD106001
+  Item #332, AP 0, Addr 0x20200530, Value 0x000011D0
+  Item #333, AP 0, Addr 0x20200534, Value 0x02812001
+  Item #334, AP 0, Addr 0x20200538, Value 0x68134A0B
+  Item #335, AP 0, Addr 0x2020053C, Value 0x6013438B
+  Item #336, AP 0, Addr 0x20200540, Value 0x68530501
+  Item #337, AP 0, Addr 0x20200544, Value 0x6053438B
+  Item #338, AP 0, Addr 0x20200548, Value 0x49080440
+  Item #339, AP 0, Addr 0x2020054C, Value 0x4202680A
+  Item #340, AP 0, Addr 0x20200550, Value 0x680AD008
+  Item #341, AP 0, Addr 0x20200554, Value 0xD0054202
+  Item #342, AP 0, Addr 0x20200558, Value 0x4202680A
+  Item #343, AP 0, Addr 0x2020055C, Value 0x680AD002
+  Item #344, AP 0, Addr 0x20200560, Value 0xD1F34202
+  Item #345, AP 0, Addr 0x20200564, Value 0x46C04770
+  Item #346, AP 0, Addr 0x20200568, Value 0x400B0100
+  Item #347, AP 0, Addr 0x2020056C, Value 0x400B0204
+  Item #348, AP 0, Addr 0x20200570, Value 0x04002001
+  Item #349, AP 0, Addr 0x20200574, Value 0x680A4908
+  Item #350, AP 0, Addr 0x20200578, Value 0x600A4382
+  Item #351, AP 0, Addr 0x2020057C, Value 0x68014807
+  Item #352, AP 0, Addr 0x20200580, Value 0xD50806C9
+  Item #353, AP 0, Addr 0x20200584, Value 0x06C96801
+  Item #354, AP 0, Addr 0x20200588, Value 0x6801D505
+  Item #355, AP 0, Addr 0x2020058C, Value 0xD50206C9
+  Item #356, AP 0, Addr 0x20200590, Value 0x06C96801
+  Item #357, AP 0, Addr 0x20200594, Value 0x4770D4F3
+  Item #358, AP 0, Addr 0x20200598, Value 0x400B0104
+  Item #359, AP 0, Addr 0x2020059C, Value 0x400B0204
+  Item #360, AP 0, Addr 0x202005A0, Value 0x00000001
+  Item #361, AP 0, Addr 0x202005A4, Value 0xAABBAABB
+  Item #362, AP 0, Addr 0x202005A8, Value 0xAABBAABB
+  Item #363, AP 0, Addr 0x202005AC, Value 0xFFFFFFFF
+  Item #364, AP 0, Addr 0x202005B0, Value 0xFFFFFFFF
+  Item #365, AP 0, Addr 0x202005B4, Value 0xFFFFFFFF
+  Item #366, AP 0, Addr 0x202005B8, Value 0xFFFFFFFF
+  Item #367, AP 0, Addr 0x202005BC, Value 0xAABBFFFF
+  Item #368, AP 0, Addr 0x202005C0, Value 0xAABBAABB
+  Item #369, AP 0, Addr 0x202005C4, Value 0xFFFFFFFF
+  Item #370, AP 0, Addr 0x202005C8, Value 0xFFFFFFFF
+  Item #371, AP 0, Addr 0x202005CC, Value 0xFFFFFFFF
+  Item #372, AP 0, Addr 0x202005D0, Value 0xFFFFFFFF
+  Item #373, AP 0, Addr 0x202005D4, Value 0xFFFFFFFF
+  Item #374, AP 0, Addr 0x202005D8, Value 0xFFFFFFFF
+  Item #375, AP 0, Addr 0x202005DC, Value 0xFFFFFFFF
+  Item #376, AP 0, Addr 0x202005E0, Value 0xFFFFFFFF
+  Item #377, AP 0, Addr 0x202005E4, Value 0xFFFFFFFF
+  Item #378, AP 0, Addr 0x202005E8, Value 0xFFFFFFFF
+  Item #379, AP 0, Addr 0x202005EC, Value 0xFFFFFFFF
+  Item #380, AP 0, Addr 0x202005F0, Value 0xFFFFFFFF
+  Item #381, AP 0, Addr 0x202005F4, Value 0xFFFFFFFF
+  Item #382, AP 0, Addr 0x202005F8, Value 0xFFFFFFFF
+  Item #383, AP 0, Addr 0x202005FC, Value 0x1879DAC3
+  Item #384, AP 0, Addr 0x20200600, Value 0x00000000
+  Item #385, AP 0, Addr 0x20200604, Value 0x00000000
+  Item #386, AP 0, Addr 0x20200608, Value 0x00000000
+  Item #387, AP 0, Addr 0x2020060C, Value 0x00000000
+  Item #388, AP 0, Addr 0x20200610, Value 0x00000000
+  Item #389, AP 0, Addr 0x20200614, Value 0x00000000
+  Item #390, AP 0, Addr 0x20200618, Value 0x00000000
+  Item #391, AP 0, Addr 0x2020061C, Value 0x00000000
+  Item #392, AP 0, Addr 0x20200620, Value 0x00000000
+  Item #393, AP 0, Addr 0x20200624, Value 0x00000000
+  Item #394, AP 0, Addr 0x20200628, Value 0x00000000
+  Item #395, AP 0, Addr 0x2020062C, Value 0x00000000
+  Item #396, AP 0, Addr 0x20200630, Value 0x00000000
+  Item #397, AP 0, Addr 0x20200634, Value 0x00000000
+  Item #398, AP 0, Addr 0x20200638, Value 0x00000000
+  Item #399, AP 0, Addr 0x2020063C, Value 0x00000000
+  Item #400, AP 0, Addr 0x20200640, Value 0x00000000
+  Item #401, AP 0, Addr 0x20200644, Value 0x00000000
+  Item #402, AP 0, Addr 0x20200648, Value 0x00000000
+  Item #403, AP 0, Addr 0x2020064C, Value 0x00000000
+  Item #404, AP 0, Addr 0x20200650, Value 0x00000000
+  Item #405, AP 0, Addr 0x20200654, Value 0x00000000
+  Item #406, AP 0, Addr 0x20200658, Value 0x00000000
+  Item #407, AP 0, Addr 0x2020065C, Value 0x00000000
+  Item #408, AP 0, Addr 0x20200660, Value 0x00000000
+  Item #409, AP 0, Addr 0x20200664, Value 0x00000000
+  Item #410, AP 0, Addr 0x20200668, Value 0x00000000
+  Item #411, AP 0, Addr 0x2020066C, Value 0x00000000
+  Item #412, AP 0, Addr 0x20200670, Value 0x00000000
+  Item #413, AP 0, Addr 0x20200674, Value 0x00000000
+  Item #414, AP 0, Addr 0x20200678, Value 0x00000000
+  Item #415, AP 0, Addr 0x2020067C, Value 0x00000000
+  Item #416, AP 0, Addr 0x20200680, Value 0x00000000
+  Item #417, AP 0, Addr 0x20200684, Value 0x00000000
+  Item #418, AP 0, Addr 0x20200688, Value 0x00000000
+  Item #419, AP 0, Addr 0x2020068C, Value 0x00000000
+  Item #420, AP 0, Addr 0x20200690, Value 0x00000000
+  Item #421, AP 0, Addr 0x20200694, Value 0x00000000
+  Item #422, AP 0, Addr 0x20200698, Value 0x00000000
+  Item #423, AP 0, Addr 0x2020069C, Value 0x00000000
+  Item #424, AP 0, Addr 0x202006A0, Value 0x00000000
+  Item #425, AP 0, Addr 0x202006A4, Value 0x00000000
+  Item #426, AP 0, Addr 0x202006A8, Value 0x00000000
+  Item #427, AP 0, Addr 0x202006AC, Value 0x00000000
+  Item #428, AP 0, Addr 0x202006B0, Value 0x00000000
+  Item #429, AP 0, Addr 0x202006B4, Value 0x00000000
+  Item #430, AP 0, Addr 0x202006B8, Value 0x00000000
+  Item #431, AP 0, Addr 0x202006BC, Value 0x00000000
+  Item #432, AP 0, Addr 0x202006C0, Value 0x00000000
+  Item #433, AP 0, Addr 0x202006C4, Value 0x00000000
+  Item #434, AP 0, Addr 0x202006C8, Value 0x00000000
+  Item #435, AP 0, Addr 0x202006CC, Value 0x00000000
+  Item #436, AP 0, Addr 0x202006D0, Value 0x00000000
+  Item #437, AP 0, Addr 0x202006D4, Value 0x00000000
+  Item #438, AP 0, Addr 0x202006D8, Value 0x00000000
+  Item #439, AP 0, Addr 0x202006DC, Value 0x00000000
+  Item #440, AP 0, Addr 0x202006E0, Value 0x00000000
+  Item #441, AP 0, Addr 0x202006E4, Value 0x00000000
+  Item #442, AP 0, Addr 0x202006E8, Value 0x00000000
+  Item #443, AP 0, Addr 0x202006EC, Value 0x00000000
+  Item #444, AP 0, Addr 0x202006F0, Value 0x00000000
+  Item #445, AP 0, Addr 0x202006F4, Value 0x00000000
+  Item #446, AP 0, Addr 0x202006F8, Value 0x00000000
+  Item #447, AP 0, Addr 0x202006FC, Value 0x00000000
+  Item #448, AP 0, Addr 0x20200700, Value 0x00000000
+  Item #449, AP 0, Addr 0x20200704, Value 0x00000000
+  Item #450, AP 0, Addr 0x20200708, Value 0x00000000
+  Item #451, AP 0, Addr 0x2020070C, Value 0x00000000
+  Item #452, AP 0, Addr 0x20200710, Value 0x00000000
+  Item #453, AP 0, Addr 0x20200714, Value 0x00000000
+  Item #454, AP 0, Addr 0x20200718, Value 0x00000000
+  Item #455, AP 0, Addr 0x2020071C, Value 0x00000000
+  Item #456, AP 0, Addr 0x20200720, Value 0x00000001
+  Item #457, AP 0, Addr 0x20200724, Value 0x02150216
+  Item #458, AP 0, Addr 0x20200728, Value 0x03020301
+  Item #459, AP 0, Addr 0x2020072C, Value 0xFFFF12A8
+  Item #460, AP 0, Addr 0x20200730, Value 0xFFFFFFFF
+  Item #461, AP 0, Addr 0x20200734, Value 0xFFFFFFFF
+  Item #462, AP 0, Addr 0x20200738, Value 0xFFFFFFFF
+  Item #463, AP 0, Addr 0x2020073C, Value 0xFFFFFFFF
+  Item #464, AP 0, Addr 0x20200740, Value 0xFFFFFFFF
+  Item #465, AP 0, Addr 0x20200744, Value 0xFFFFFFFF
+  Item #466, AP 0, Addr 0x20200748, Value 0xFFFFFFFF
+  Item #467, AP 0, Addr 0x2020074C, Value 0xFFFFFFFF
+  Item #468, AP 0, Addr 0x20200750, Value 0xFFFFFFFF
+  Item #469, AP 0, Addr 0x20200754, Value 0xFFFFFFFF
+  Item #470, AP 0, Addr 0x20200758, Value 0xFFFFFFFF
+  Item #471, AP 0, Addr 0x2020075C, Value 0xFFFFFFFF
+  Item #472, AP 0, Addr 0x20200760, Value 0xFFFFFFFF
+  Item #473, AP 0, Addr 0x20200764, Value 0xFFFFFFFF
+  Item #474, AP 0, Addr 0x20200768, Value 0xFFFFFFFF
+  Item #475, AP 0, Addr 0x2020076C, Value 0xFFFFFFFF
+  Item #476, AP 0, Addr 0x20200770, Value 0x0048FFFF
+  Item #477, AP 0, Addr 0x20200774, Value 0x0F7DF416
+  Item #478, AP 0, Addr 0x20200778, Value 0x00000000
+  Item #479, AP 0, Addr 0x2020077C, Value 0x00000000
+  Item #480, AP 0, Addr 0x20200780, Value 0x00000000
+  Item #481, AP 0, Addr 0x20200784, Value 0x00000000
+  Item #482, AP 0, Addr 0x20200788, Value 0x00000000
+  Item #483, AP 0, Addr 0x2020078C, Value 0x00000000
+  Item #484, AP 0, Addr 0x20200790, Value 0x00000000
+  Item #485, AP 0, Addr 0x20200794, Value 0x00000000
+  Item #486, AP 0, Addr 0x20200798, Value 0x00000000
+  Item #487, AP 0, Addr 0x2020079C, Value 0x00000000
+  Item #488, AP 0, Addr 0x202007A0, Value 0x00000000
+  Item #489, AP 0, Addr 0x202007A4, Value 0x00000000
+  Item #490, AP 0, Addr 0x202007A8, Value 0x00000000
+  Item #491, AP 0, Addr 0x202007AC, Value 0x00000000
+  Item #492, AP 0, Addr 0x202007B0, Value 0x00000000
+  Item #493, AP 0, Addr 0x202007B4, Value 0x00000000
+  Item #494, AP 0, Addr 0x202007B8, Value 0x00000000
+  Item #495, AP 0, Addr 0x202007BC, Value 0x00000000
+  Item #496, AP 0, Addr 0x202007C0, Value 0x00000000
+  Item #497, AP 0, Addr 0x202007C4, Value 0x00000000
+  Item #498, AP 0, Addr 0x202007C8, Value 0x00000000
+  Item #499, AP 0, Addr 0x202007CC, Value 0x00000000
+  Item #500, AP 0, Addr 0x202007D0, Value 0x00000000
+  Item #501, AP 0, Addr 0x202007D4, Value 0x00000000
+  Item #502, AP 0, Addr 0x202007D8, Value 0x00000000
+  Item #503, AP 0, Addr 0x202007DC, Value 0x00000000
+  Item #504, AP 0, Addr 0x202007E0, Value 0x00000000
+  Item #505, AP 0, Addr 0x202007E4, Value 0x00000000
+  Item #506, AP 0, Addr 0x202007E8, Value 0x00000000
+  Item #507, AP 0, Addr 0x202007EC, Value 0x00000000
+  Item #508, AP 0, Addr 0x202007F0, Value 0x00000000
+  Item #509, AP 0, Addr 0x202007F4, Value 0x00000000
+  Item #510, AP 0, Addr 0x202007F8, Value 0x00000000
+  Item #511, AP 0, Addr 0x202007FC, Value 0x00000000
+  Item #512, AP 0, Addr 0x20200800, Value 0x00000000
+  Item #513, AP 0, Addr 0x20200804, Value 0x00000000
+  Item #514, AP 0, Addr 0x20200808, Value 0x00000000
+  Item #515, AP 0, Addr 0x2020080C, Value 0x00000000
+  Item #516, AP 0, Addr 0x20200810, Value 0x00000000
+  Item #517, AP 0, Addr 0x20200814, Value 0x00000000
+  Item #518, AP 0, Addr 0x20200818, Value 0x00000000
+  Item #519, AP 0, Addr 0x2020081C, Value 0x00000000
+  Item #520, AP 0, Addr 0x20200820, Value 0x00000000
+  Item #521, AP 0, Addr 0x20200824, Value 0x00000000
+  Item #522, AP 0, Addr 0x20200828, Value 0x00000000
+  Item #523, AP 0, Addr 0x2020082C, Value 0x00000000
+  Item #524, AP 0, Addr 0x20200830, Value 0x00000000
+  Item #525, AP 0, Addr 0x20200834, Value 0x00000000
+  Item #526, AP 0, Addr 0x20200838, Value 0x00000000
+  Item #527, AP 0, Addr 0x2020083C, Value 0x00000000
+  Item #528, AP 0, Addr 0x20200840, Value 0x00000000
+  Item #529, AP 0, Addr 0x20200844, Value 0x00000000
+  Item #530, AP 0, Addr 0x20200848, Value 0x00000000
+  Item #531, AP 0, Addr 0x2020084C, Value 0x00000000
+  Item #532, AP 0, Addr 0x20200850, Value 0x00000000
+  Item #533, AP 0, Addr 0x20200854, Value 0x00000000
+  Item #534, AP 0, Addr 0x20200858, Value 0x00000000
+  Item #535, AP 0, Addr 0x2020085C, Value 0x00000000
+  Item #536, AP 0, Addr 0x20200860, Value 0x00000000
+  Item #537, AP 0, Addr 0x20200864, Value 0x00000000
+  Item #538, AP 0, Addr 0x20200868, Value 0x00000000
+  Item #539, AP 0, Addr 0x2020086C, Value 0x00000000
+  Item #540, AP 0, Addr 0x20200870, Value 0x00000000
+  Item #541, AP 0, Addr 0x20200874, Value 0x00000000
+  Item #542, AP 0, Addr 0x20200878, Value 0x00000000
+  Item #543, AP 0, Addr 0x2020087C, Value 0x00000000
+  Item #544, AP 0, Addr 0x20200880, Value 0x00000000
+00:53:50:691 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x00030003, "DAP Read Memory (32 bit) - Success" - ID 70
+00:53:50:952 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x00030003, "DAP Read Memory (32 bit) - Success" - ID 71
+00:53:51:211 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x00030003, "DAP Read Memory (32 bit) - Success" - ID 72
+00:53:51:473 (21/05/2025) - READ  MEM Access, AP 0x00000000, Addr 0xE000EDF0, Val 0x00030003, "DAP Read Memory (32 bit) - Success" - ID 73
+00:53:51:534 (21/05/2025) - START SEQUENCE "StopTarget", "default" - ID 43
+00:53:51:541 (21/05/2025) - WRITE MEM BLOCK Access, AP 0x00000000, Start Addr 0xE0002000, End Addr 0xE0002017, "DAP Write Memory Block - Success" - ID 74
+  Item #0, AP 0, Addr 0xE0002000, Value 0x00000002
+  Item #1, AP 0, Addr 0xE0002004, Value 0x00000000
+  Item #2, AP 0, Addr 0xE0002008, Value 0x00000000
+  Item #3, AP 0, Addr 0xE000200C, Value 0x00000000
+  Item #4, AP 0, Addr 0xE0002010, Value 0x00000000
+  Item #5, AP 0, Addr 0xE0002014, Value 0x00000000
+00:53:51:541 (21/05/2025) - START SEQUENCE "_UnInitTrace", "default" - ID 44
+00:53:51:541 (21/05/2025) - END SEQUENCE "_UnInitTrace", "success" - ID 45
+00:53:51:543 (21/05/2025) - START SEQUENCE "DebugPortStop", "default" - ID 46
+00:53:51:545 (21/05/2025) - WRITE DP  Access, Addr 0x00000004, Val 0x00000000, "DAP Write DP - Success" - ID 75
+00:53:51:545 (21/05/2025) - END SEQUENCE "DebugPortStop", "success" - ID 47
+00:53:51:545 (21/05/2025) - START SEQUENCE "UnInitDebugger", "default" - ID 48
+00:53:51:549 (21/05/2025) - END SEQUENCE "UnInitDebugger", "success" - ID 49
+00:53:51:549 (21/05/2025) - START SEQUENCE "_UnInitDriver", "default" - ID 50
+00:53:51:549 (21/05/2025) - END SEQUENCE "_UnInitDriver", "success" - ID 51
+00:53:51:549 (21/05/2025) - END SEQUENCE "StopTarget", "success" - ID 52
